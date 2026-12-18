@@ -9,124 +9,223 @@
 <meta property="og:description" content="Accoglienza di casa nel centro di Menaggio">
 <meta property="og:image" content="https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=1200&auto=format&fit=crop">
 <meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "B&B A Casa di Anna", "description": "Accoglienza di casa nel centro di Menaggio", "telephone": "+39 328 0534643", "address": "Via Luigi Cadorna 9, 22017 Menaggio (CO)", "email": "anna.dellorto@hotmail.it"}</script>
-<style>:root{--p:#7D5BA6;--a:#F2D8CF;--bg:#FAF7F2}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#222;background:#fff;line-height:1.6}
-h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.15;margin:0 0 .5rem}
-a{color:inherit}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-.ribbon{background:#111;color:#fff;font-size:.82rem;text-align:center;padding:.45rem 1rem}
+<style>:root{--p:#7D5BA6;--a:#F2D8CF;--bg:#F8F2FA;--fh:'Cormorant Garamond',Georgia,serif;--fb:'Montserrat',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--fb);color:#232323;background:#fff;line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:var(--fh);line-height:1.12;margin:0 0 .55rem;font-weight:600}
+h2{font-size:clamp(1.55rem,4.5vw,2.3rem)}
+p{margin:.4rem 0}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,28px)}
+.ribbon{background:#141414;color:#eee;font-size:.8rem;text-align:center;padding:.5rem 1rem}
 .ribbon b{color:#ffd76a}
-header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #eee;z-index:50}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
-.logo{font-family:Georgia,serif;font-weight:700;font-size:1.15rem;color:var(--p);text-decoration:none}
-.links{display:flex;gap:1.1rem;align-items:center;font-size:.95rem}
-.links a{text-decoration:none;color:#444}.links a:hover{color:var(--p)}
-.lang{display:flex;gap:.25rem}.lang button{border:1px solid #ddd;background:#fff;border-radius:999px;padding:.15rem .6rem;cursor:pointer;font-size:.8rem}
+header{position:sticky;top:0;background:color-mix(in srgb,#fff 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid #ececec;z-index:60}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.65rem 0;min-height:56px}
+.logo{font-family:var(--fh);font-weight:700;font-size:clamp(1rem,3.5vw,1.25rem);color:var(--p);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:.6rem 0}
+.links{display:flex;gap:1rem;align-items:center;font-size:.94rem}
+.links a.nl{text-decoration:none;color:#444;padding:.5rem .1rem}
+.links a.nl:hover{color:var(--p)}
+.lang{display:flex;gap:.25rem;flex:none}
+.lang button{border:1px solid #ddd;background:#fff;border-radius:999px;padding:.3rem .65rem;cursor:pointer;font-size:.8rem;min-height:36px}
 .lang button.on{background:var(--p);color:#fff;border-color:var(--p)}
-.btn{display:inline-block;background:var(--p);color:#fff!important;text-decoration:none;padding:.7rem 1.3rem;border-radius:999px;font-weight:600;border:2px solid var(--p)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;background:var(--p);color:#fff!important;text-decoration:none;padding:.75rem 1.35rem;border-radius:999px;font-weight:600;border:2px solid var(--p);min-height:48px;font-size:1rem;cursor:pointer}
 .btn.alt{background:transparent;color:var(--p)!important}
 .btn.light{background:#fff;color:var(--p)!important;border-color:#fff}
-.hero{position:relative;color:#fff;background:#000}
-.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62}
-.hero .in{position:relative;padding:5.2rem 0 4.2rem;max-width:720px}
-.hero .zone{text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;color:#ffe9a8;font-weight:700}
-.hero h1{font-size:clamp(2.1rem,6vw,3.4rem);margin:.4rem 0 .6rem}
-.hero p{font-size:1.12rem;max-width:560px}
-.cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.3rem}
-.badges{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.2rem}
-.badges span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.25rem .7rem;border-radius:999px;font-size:.83rem}
-section{padding:3.4rem 0}section.alt{background:var(--bg)}
-.kicker{color:var(--p);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
-.grid2 img{width:100%;height:100%;max-height:420px;object-fit:cover;border-radius:18px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1.4rem}
-.card{background:#fff;border:1px solid #eee;border-top:4px solid var(--a);border-radius:14px;padding:1.2rem;box-shadow:0 4px 18px rgba(0,0,0,.05)}
-.card h3{color:var(--p);font-size:1.08rem}.card p{margin:0;color:#555;font-size:.95rem}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin-top:1.4rem}
-.stat{background:var(--p);color:#fff;border-radius:14px;padding:1.3rem;text-align:center}
-.stat b{display:block;font-family:Georgia,serif;font-size:1.7rem;color:#ffe9a8}.stat span{font-size:.9rem;opacity:.92}
-.contact{background:#fff;border:1px solid #eee;border-radius:18px;padding:1.6rem;box-shadow:0 6px 24px rgba(0,0,0,.06)}
-.contact p{margin:.35rem 0}.contact .big{font-size:1.25rem;font-weight:700;color:var(--p)}
-.note{font-size:.86rem;color:#777}
-footer{background:#151515;color:#ddd;padding:2.2rem 0 5.5rem;font-size:.92rem}
-footer .demo{color:#aaa;font-size:.82rem;margin-top:1rem;border-top:1px solid #333;padding-top:1rem}
+.btn.ghostw{background:rgba(255,255,255,.14);color:#fff!important;border-color:rgba(255,255,255,.6)}
+.hero{position:relative;color:#fff;background:#111}
+.hero .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.42),rgba(0,0,0,.18) 45%,rgba(0,0,0,.5))}
+.hero.split::after{display:none}
+.hero .in{z-index:1}
+.hero .in{position:relative;padding:clamp(3rem,10vw,5.5rem) 0 clamp(2.6rem,8vw,4.5rem)}
+.zone{text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;color:var(--a);font-weight:700}
+.hero h1{font-size:clamp(2.1rem,8.5vw,3.9rem);margin:.45rem 0 .6rem;max-width:14ch}
+.hero .tag{font-size:clamp(1.02rem,3.4vw,1.25rem);max-width:34rem}
+.cta{display:flex;gap:.65rem;flex-wrap:wrap;margin-top:1.25rem}
+.badges{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.1rem}
+.badges span{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.4);padding:.3rem .75rem;border-radius:999px;font-size:.82rem}
+.hero.split{background:var(--bg);color:#232323}
+.hero.split .in{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,3rem);align-items:center}
+.hero.split .tag{color:#444}
+.hero.split .ph{border-radius:22px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.18)}
+.hero.split .ph img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}
+.marquee{background:var(--p);color:#fff;overflow:hidden;padding:.65rem 0}
+.marquee .track{display:flex;gap:2.2rem;white-space:nowrap;width:max-content;animation:mq 26s linear infinite;font-family:var(--fh);font-size:1.02rem}
+.marquee span::after{content:"✦";margin-left:2.2rem;color:var(--a)}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.marquee .track{animation:none}}
+section{padding:clamp(2.6rem,7vw,4.2rem) 0}
+section.alt{background:var(--bg)}
+.kicker{color:var(--p);font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:.74rem;margin-bottom:.35rem}
+.lead{max-width:44rem;color:#444;font-size:1.05rem}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.grid2 .ph{border-radius:20px;overflow:hidden}
+.grid2 .ph img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:1rem;margin-top:1.5rem}
+.card{background:#fff;border:1px solid #eee;border-radius:16px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,.05);display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card .b{padding:1.05rem 1.15rem 1.25rem}
+.card h3{color:var(--p);font-size:1.12rem}
+.card p{color:#555;font-size:.95rem;margin:0}
+.card .meta{margin-top:.6rem;font-size:.85rem;color:var(--p);font-weight:600}
+.menu{margin-top:1.4rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:1.6rem 2.4rem}
+.menu h3{color:var(--p);border-bottom:2px solid var(--a);padding-bottom:.4rem}
+.mi{display:flex;align-items:baseline;gap:.5rem;padding:.45rem 0}
+.mi .n{font-weight:600}
+.mi .dots{flex:1;border-bottom:2px dotted #ccc;min-width:1.2rem}
+.mi .d{display:block;color:#666;font-size:.88rem;font-weight:400}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:.8rem;margin-top:1.4rem}
+.gallery button{border:0;padding:0;background:none;cursor:pointer;border-radius:14px;overflow:hidden}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .35s}
+.gallery button:hover img{transform:scale(1.05)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:1rem;margin-top:1.5rem}
+.stat{background:var(--p);color:#fff;border-radius:16px;padding:1.25rem;text-align:center}
+.stat b{display:block;font-family:var(--fh);font-size:clamp(1.4rem,4vw,1.9rem);color:var(--a)}
+.stat span{font-size:.9rem;opacity:.93}
+.bookbar{background:#fff;border:1px solid #eee;border-radius:18px;box-shadow:0 14px 36px rgba(0,0,0,.14);padding:1rem;display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:.7rem;margin-top:-2.2rem;position:relative;z-index:5}
+.bookbar label{font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#666;display:block}
+.bookbar input,.bookbar select{width:100%;padding:.65rem .7rem;border:1px solid #ddd;border-radius:10px;font:inherit;min-height:48px;background:#fff}
+.bookbar .go{align-self:end}
+.formcard{background:#fff;border:1px solid #eee;border-radius:18px;padding:clamp(1.1rem,3vw,1.6rem);box-shadow:0 8px 26px rgba(0,0,0,.06)}
+.formcard .row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.formcard label{font-size:.8rem;font-weight:700;color:#555;display:block;margin-top:.7rem}
+.formcard input,.formcard select,.formcard textarea{width:100%;padding:.65rem .7rem;border:1px solid #ddd;border-radius:10px;font:inherit;min-height:48px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:1rem;margin-top:1.5rem}
+.step{background:#fff;border:1px solid #eee;border-radius:16px;padding:1.2rem}
+.step .num{width:42px;height:42px;border-radius:50%;background:var(--p);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:1.15rem;margin-bottom:.6rem}
+details.faq{background:#fff;border:1px solid #eee;border-radius:14px;padding:.9rem 1.1rem;margin-top:.7rem}
+details.faq summary{cursor:pointer;font-weight:600;color:var(--p);min-height:44px;padding:.55rem 0;display:flex;align-items:center}
+details.faq p{color:#555}
+.map{border:0;width:100%;height:320px;border-radius:18px}
+.contact{background:#fff;border:1px solid #eee;border-radius:18px;padding:clamp(1.1rem,3vw,1.6rem);box-shadow:0 8px 26px rgba(0,0,0,.06)}
+.contact .big{font-family:var(--fh);font-size:1.3rem;color:var(--p)}
+.note{font-size:.85rem;color:#888}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem}
+.chips span{background:var(--bg);border:1px solid #e5ddd2;color:var(--p);padding:.35rem .8rem;border-radius:999px;font-size:.86rem;font-weight:600}
+footer{background:#141414;color:#ddd;padding:2.4rem 0 calc(6rem + env(safe-area-inset-bottom));font-size:.93rem}
+footer .demo{color:#9a9a9a;font-size:.82rem;margin-top:1.1rem;border-top:1px solid #2c2c2c;padding-top:1rem}
 .mobilebar{display:none}
-@media(max-width:760px){.links a{display:none}.grid2{grid-template-columns:1fr}.hero .in{padding:3.4rem 0 3rem}
-.mobilebar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:60;box-shadow:0 -2px 14px rgba(0,0,0,.18)}
-.mobilebar a{text-align:center;padding:.95rem .5rem;text-decoration:none;font-weight:700;color:#fff;background:var(--p)}
-.mobilebar a:last-child{background:var(--a);color:#1a1a1a}}
+dialog#lb{border:0;padding:0;background:transparent;max-width:min(94vw,900px)}
+dialog#lb img{width:100%;border-radius:16px}
+dialog#lb::backdrop{background:rgba(0,0,0,.75)}
+@media(max-width:900px){.links a.nl{display:none}}
+@media(max-width:760px){
+.grid2{grid-template-columns:1fr}
+.hero.split .in{grid-template-columns:1fr}
+.bookbar{grid-template-columns:1fr 1fr;margin-top:1rem}
+.bookbar .go{grid-column:1/-1}
+.formcard .row{grid-template-columns:1fr}
+.mobilebar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:70;box-shadow:0 -3px 16px rgba(0,0,0,.2);padding-bottom:env(safe-area-inset-bottom);background:var(--p)}
+.mobilebar a{text-align:center;padding:.95rem .4rem;text-decoration:none;font-weight:700;color:#fff;background:var(--p);min-height:52px;display:flex;align-items:center;justify-content:center}
+.mobilebar a:last-child{background:var(--a);color:#191919}
+}
+@media(max-width:420px){.bookbar{grid-template-columns:1fr}.cta .btn{flex:1 1 auto}}
 </style>
 </head>
 <body>
 <div class="ribbon">✨ <b>Anteprima gratuita</b> preparata da Mattia per B&amp;B A Casa di Anna — contenuti e foto da confermare con il titolare</div>
 <header><div class="wrap nav">
 <a class="logo" href="#top">B&amp;B A Casa di Anna</a>
-<nav class="links">
-<a href="#chi-siamo" class="i18n" data-en="About">Chi siamo</a>
-<a href="#servizi" class="i18n" data-en="Services">Servizi</a>
-<a href="#perche-noi" class="i18n" data-en="Why us">Perché noi</a>
-<a href="#contatti" class="i18n" data-en="Contact">Contatti</a>
+<nav class="links"><a class="nl i18n" href="#chi-siamo" data-en="About">Chi siamo</a><a class="nl i18n" href="#camere" data-en="Stay">Soggiorno</a><a class="nl i18n" href="#prenota" data-en="Book">Prenota</a><a class="nl i18n" href="#contatti" data-en="Contact">Contatti</a>
 <span class="lang"><button data-lang="it" class="on">IT</button><button data-lang="en">EN</button></span>
 <a class="btn" href="tel:+393280534643">📞 <span class="i18n" data-en="Call">Chiama</span></a>
 </nav></div></header>
-
-<div class="hero" id="top"><img class="bg" src="https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=1600&auto=format&fit=crop" alt="B&amp;B A Casa di Anna — Menaggio">
-<div class="wrap in">
-<div class="zone">Bed &amp; Breakfast · Menaggio</div>
+<div class="hero split" id="top"><div class="wrap in">
+<div><div class="zone">Bed &amp; Breakfast · Menaggio</div>
 <h1>B&amp;B A Casa di Anna</h1>
-<p class="i18n" data-en="Homely welcome in the centre of Menaggio">Accoglienza di casa nel centro di Menaggio</p>
-<div class="cta"><a class="btn light" href="tel:+393280534643">Richiedi disponibilità</a><a class="btn light" href="https://wa.me/393280534643?text=Buongiorno%2C%20vorrei%20informazioni%20da%20B%26B%20A%20Casa%20di%20Anna." target="_blank" rel="noopener">WhatsApp</a></div>
-<div class="badges"><span class="i18n" data-en="Direct booking, no middlemen">Prenotazione diretta, senza intermediari</span><span class="i18n" data-en="Info always up to date">Informazioni sempre aggiornate</span><span>IT · EN</span></div>
+<p class="tag i18n" data-en="Homely welcome in the centre of Menaggio">Accoglienza di casa nel centro di Menaggio</p>
+<div class="cta"><a class="btn" href="#prenota">Richiedi disponibilità</a><a class="btn alt" href="https://wa.me/393280534643" target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="chips"><span>Centro di Menaggio</span><span>Colazione inclusa</span><span>Prenota diretto</span></div></div>
+<div class="ph"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=1200&auto=format&fit=crop" alt="B&amp;B A Casa di Anna"></div>
 </div></div>
-
-<section id="chi-siamo"><div class="wrap grid2">
+<div class="marquee" aria-hidden="true"><div class="track"><span>B&amp;B</span><span>Menaggio</span><span>Colazione</span><span>Lago di Como</span><span>Accoglienza</span><span>B&amp;B</span><span>Menaggio</span><span>Colazione</span><span>Lago di Como</span><span>Accoglienza</span></div></div>
+<section id="chi-siamo" class=""><div class="wrap grid2">
 <div><div class="kicker i18n" data-en="About us">Chi siamo</div>
-<h2 class="i18n" data-en="Welcome to B&amp;B A Casa di Anna">Benvenuti da B&amp;B A Casa di Anna</h2>
-<p>A Casa di Anna è il B&amp;B centrale di Menaggio dove sentirsi a casa: camere curate, colazione e consigli di chi il lago lo vive ogni giorno. Il nuovo sito su dominio proprio rende la prenotazione diretta semplice, in italiano e inglese.</p>
-<p class="note i18n" data-en="Demo text: final copy will be written together with the owner.">Testo dimostrativo: i contenuti definitivi saranno scritti insieme al titolare.</p></div>
-<img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=1000&auto=format&fit=crop" alt="B&amp;B A Casa di Anna">
+<h2>Come a casa, sul lago</h2>
+<p class="lead">A Casa di Anna è il B&amp;B centrale di Menaggio dove sentirsi a casa: camere curate, colazione e i consigli di chi il lago lo vive ogni giorno.</p>
+<p>Il nuovo sito su dominio proprio rende la prenotazione diretta semplice, in italiano e inglese, senza passare dai portali.</p></div>
+<div class="ph"><img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?q=80&w=1000&auto=format&fit=crop" alt="B&amp;B A Casa di Anna" loading="lazy"></div>
 </div></section>
-
-<section class="alt" id="servizi"><div class="wrap">
-<div class="kicker i18n" data-en="What we offer">Cosa offriamo</div>
-<h2 class="i18n" data-en="Our services">I nostri servizi</h2>
-<div class="cards"><div class="card"><h3>Camere</h3><p>Camere accoglienti e silenziose, nel centro di Menaggio.</p></div>
-<div class="card"><h3>Colazione</h3><p>Colazione con prodotti freschi e locali.</p></div>
-<div class="card"><h3>Prenota diretto</h3><p>Richiedi le date: rispondiamo noi, senza portali.</p></div>
-<div class="card"><h3>Il lago</h3><p>Traghetti, spiagge e passeggiate a pochi minuti.</p></div></div>
+<div class="wrap"><form class="bookbar" id="f-stay" data-biz="B&amp;B A Casa di Anna" data-wa="393280534643" data-mail="anna.dellorto@hotmail.it" data-tel="393280534643" onsubmit="event.preventDefault();sendForm('f-stay','stay')">
+<div><label class="i18n" data-en="Check-in">Arrivo</label><input type="date" name="in"></div>
+<div><label class="i18n" data-en="Check-out">Partenza</label><input type="date" name="out"></div>
+<div><label class="i18n" data-en="Guests">Ospiti</label><select name="guests"><option>2</option><option>3</option><option>4</option><option>5+</option></select></div>
+<button class="btn go" type="submit">Richiedi disponibilità</button></form></div>
+<section id="camere"><div class="wrap">
+<div class="kicker i18n" data-en="Stay">Soggiorno</div>
+<h2>Camere e colazione</h2>
+<div class="cards"><div class="card"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=800&auto=format&fit=crop" alt="Camere accoglienti" loading="lazy"><div class="b"><h3>Camere accoglienti</h3><p>Silenzio e comfort nel centro di Menaggio.</p><p class="meta">Bagno privato</p></div></div><div class="card"><img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?q=80&w=800&auto=format&fit=crop" alt="Colazione" loading="lazy"><div class="b"><h3>Colazione</h3><p>Prodotti freschi e locali per iniziare la giornata.</p><p class="meta">Inclusa nel soggiorno</p></div></div><div class="card"><img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=800&auto=format&fit=crop" alt="Consigli sul lago" loading="lazy"><div class="b"><h3>Consigli sul lago</h3><p>Traghetti, spiagge e passeggiate: chiedici pure.</p><p class="meta">Accoglienza personale</p></div></div></div>
+<div class="chips"><span>Centro storico</span><span>Colazione</span><span>Wi-Fi</span><span>Traghetti vicini</span><span>Consigli locali</span></div>
+<p class="note i18n" data-en="Demo content: rooms, services and rates will be finalised with the owner.">Contenuti dimostrativi: sistemazioni, servizi e tariffe saranno concordati con il titolare.</p>
+<div class="stats"><div class="stat"><b>4,9</b><span>valutazione ospiti</span></div><div class="stat"><b>Centro</b><span>di Menaggio</span></div><div class="stat"><b>Diretto</b><span>senza portali</span></div></div>
 </div></section>
-
-<section id="perche-noi"><div class="wrap">
-<div class="kicker i18n" data-en="Why choose us">Perché sceglierci</div>
-<h2 class="i18n" data-en="The new version of the website">La nuova versione del sito</h2>
-<p class="i18n" data-en="This version replaces the previous website: modern, fast on phones, easy to update, direct booking with no portal commissions, and versions for foreign guests.">Questa versione sostituisce il sito precedente: grafica moderna e veloce sul telefono, contenuti aggiornabili, prenotazione diretta senza commissioni dei portali e versioni per gli ospiti stranieri.</p>
-<div class="stats"><div class="stat"><b>4,9</b><span>valutazione ospiti</span></div>
-<div class="stat"><b>Centro</b><span>di Menaggio</span></div>
-<div class="stat"><b>Diretto</b><span>prenota senza portali</span></div></div>
+<section class="alt"><div class="wrap">
+<div class="kicker i18n" data-en="Around here">Nei dintorni</div>
+<h2 class="i18n" data-en="Things to do nearby">Cosa fare nei dintorni</h2>
+<div class="cards"><div class="card"><div class="b"><h3>Lungolago di Menaggio</h3><p>Passeggiate e gelati a due passi.</p></div></div><div class="card"><div class="b"><h3>Traghetti</h3><p>Bellagio, Varenna e le ville del lago.</p></div></div><div class="card"><div class="b"><h3>Spiagge e lidi</h3><p>Bagno nel lago nelle vicinanze.</p></div></div></div>
 </div></section>
-
-<section class="alt" id="contatti"><div class="wrap">
+<section id="prenota"><div class="wrap grid2">
+<div><div class="kicker i18n" data-en="Direct booking">Prenotazione diretta</div>
+<h2 class="i18n" data-en="Book direct, save the commissions">Prenota diretto, senza commissioni</h2>
+<p class="lead i18n" data-en="Booking from this site means talking straight to us: best conditions and personal advice on your stay.">Prenotare da questo sito significa parlare direttamente con noi: condizioni migliori e consigli su misura per il tuo soggiorno.</p></div>
+<div class="formcard"><form id="f-stay2" data-biz="B&amp;B A Casa di Anna" data-wa="393280534643" data-mail="anna.dellorto@hotmail.it" data-tel="393280534643" onsubmit="event.preventDefault();sendForm('f-stay2','stay')">
+<div class="row"><div><label class="i18n" data-en="Check-in">Arrivo</label><input type="date" name="in"></div>
+<div><label class="i18n" data-en="Check-out">Partenza</label><input type="date" name="out"></div></div>
+<label class="i18n" data-en="Guests">Ospiti</label><select name="guests"><option>2</option><option>3</option><option>4</option><option>5+</option></select>
+<div class="cta"><button class="btn" type="submit">Richiedi disponibilità</button></div></form></div>
+</div></section>
+<section><div class="wrap">
+<div class="kicker i18n" data-en="Gallery">Galleria</div>
+<h2 class="i18n" data-en="A look inside">Uno sguardo dentro</h2>
+<div class="gallery"><button data-full="https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=1400&auto=format&fit=crop" aria-label="Foto 1"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=700&auto=format&fit=crop" alt="B&amp;B A Casa di Anna — foto 1" loading="lazy"></button><button data-full="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?q=80&w=1400&auto=format&fit=crop" aria-label="Foto 2"><img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?q=80&w=700&auto=format&fit=crop" alt="B&amp;B A Casa di Anna — foto 2" loading="lazy"></button><button data-full="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=1400&auto=format&fit=crop" aria-label="Foto 3"><img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=700&auto=format&fit=crop" alt="B&amp;B A Casa di Anna — foto 3" loading="lazy"></button></div>
+<p class="note i18n" data-en="Stock photos for this preview: real photos will be added with the owner.">Foto di repertorio per questa anteprima: le foto reali saranno aggiunte con il titolare.</p>
+</div></section>
+<section class="alt"><div class="wrap">
+<div class="kicker i18n" data-en="Useful info">Info utili</div>
+<h2 class="i18n" data-en="Frequently asked questions">Domande frequenti</h2><details class="faq"><summary>Come prenoto?</summary><p>Dal modulo qui sopra: rispondiamo noi con la disponibilità.</p></details><details class="faq"><summary>La colazione è inclusa?</summary><p>Sì, con prodotti freschi e locali.</p></details><details class="faq"><summary>Dove parcheggio?</summary><p>Scrivici prima dell&#x27;arrivo e ti indichiamo le soluzioni vicine.</p></details></div></section>
+<section id="contatti"><div class="wrap">
 <div class="kicker i18n" data-en="Contact">Contatti</div>
-<h2 class="i18n" data-en="Get in touch">Contattaci</h2>
-<div class="contact">
-<p class="big">B&amp;B A Casa di Anna</p>
+<h2 class="i18n" data-en="Where we are">Dove siamo</h2>
+<div class="grid2">
+<div class="contact"><p class="big">B&amp;B A Casa di Anna</p>
 <p>📍 Via Luigi Cadorna 9, 22017 Menaggio (CO)</p>
-<p>📞 <a href="tel:+393280534643">+39 328 0534643</a></p>
-<p>✉️ <a href="mailto:anna.dellorto@hotmail.it">anna.dellorto@hotmail.it</a></p>
+<p>📞 <a href="tel:+393280534643">+39 328 0534643</a></p><p>✉️ <a href="mailto:anna.dellorto@hotmail.it">anna.dellorto@hotmail.it</a></p>
 <p class="note i18n" data-en="Opening hours: to be confirmed with the owner.">Orari di apertura: da confermare con il titolare.</p>
-<div class="cta"><a class="btn" href="tel:+393280534643">Richiedi disponibilità</a><a class="btn alt" href="https://wa.me/393280534643?text=Buongiorno%2C%20vorrei%20informazioni%20da%20B%26B%20A%20Casa%20di%20Anna." target="_blank" rel="noopener">WhatsApp</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=B%26B%20A%20Casa%20di%20Anna%20Via%20Luigi%20Cadorna%209%2C%2022017%20Menaggio%20%28CO%29" target="_blank" rel="noopener"><span class="i18n" data-en="Open in Google Maps">Apri in Google Maps</span></a></div>
+<div class="cta"><a class="btn" href="tel:+393280534643">Richiedi disponibilità</a><a class="btn alt" href="https://wa.me/393280534643" target="_blank" rel="noopener">WhatsApp</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=B%26B%20A%20Casa%20di%20Anna%20Via%20Luigi%20Cadorna%209%2C%2022017%20Menaggio%20%28CO%29" target="_blank" rel="noopener"><span class="i18n" data-en="Open in Google Maps">Apri in Google Maps</span></a></div></div>
+<iframe class="map" src="https://www.google.com/maps?q=B%26B%20A%20Casa%20di%20Anna%20Via%20Luigi%20Cadorna%209%2C%2022017%20Menaggio%20%28CO%29&output=embed" loading="lazy" title="Mappa — B&amp;B A Casa di Anna" referrerpolicy="no-referrer-when-downgrade"></iframe>
 </div></div></section>
-
 <footer><div class="wrap">
 <b>B&amp;B A Casa di Anna</b> · Via Luigi Cadorna 9, 22017 Menaggio (CO) · +39 328 0534643
-<div class="demo">Anteprima dimostrativa preparata da Mattia (San Nazzaro Val Cavargna) per presentare il progetto del sito. Foto di repertorio (Unsplash) da sostituire con le foto reali dell'attività; testi, orari e servizi da confermare con il titolare prima della pubblicazione.</div>
+<div class="demo">Anteprima dimostrativa preparata da Mattia (San Nazzaro Val Cavargna) per presentare il progetto del sito. Foto di repertorio (Unsplash) da sostituire con le foto reali dell'attività; testi, orari, menu e servizi da confermare con il titolare prima della pubblicazione.</div>
 </div></footer>
-<div class="mobilebar"><a href="tel:+393280534643">📞 Chiama</a><a href="https://wa.me/393280534643?text=Buongiorno%2C%20vorrei%20informazioni%20da%20B%26B%20A%20Casa%20di%20Anna." target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="mobilebar"><a href="tel:+393280534643">📞 Chiama</a><a href="https://wa.me/393280534643" target="_blank" rel="noopener">WhatsApp</a></div>
+<dialog id="lb"><img alt="Foto ingrandita"></dialog>
 <script>
 const langBtns=document.querySelectorAll('.lang button');
 function setLang(l){document.querySelectorAll('.i18n').forEach(el=>{if(!el.dataset.it)el.dataset.it=el.textContent;el.textContent=(l==='en'&&el.dataset.en)?el.dataset.en:el.dataset.it;});langBtns.forEach(b=>b.classList.toggle('on',b.dataset.lang===l));document.documentElement.lang=l;}
 langBtns.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+const lb=document.getElementById('lb');
+if(lb){document.querySelectorAll('.gallery button').forEach(b=>b.addEventListener('click',()=>{lb.querySelector('img').src=b.dataset.full;lb.showModal();}));lb.addEventListener('click',()=>lb.close());}
+function sendForm(formId, kind){
+  const f=document.getElementById(formId); if(!f) return;
+  const get=id=>{const e=f.querySelector('[name="'+id+'"]');return e?e.value.trim():'';};
+  const biz=f.dataset.biz, wa=f.dataset.wa, mail=f.dataset.mail;
+  let lines=['Buongiorno, sono interessato a '+biz+'.'];
+  if(kind==='stay'){lines.push('Arrivo: '+(get('in')||'da definire'),'Partenza: '+(get('out')||'da definire'),'Ospiti: '+(get('guests')||'2'));}
+  if(kind==='appt'){lines.push('Servizio: '+(get('service')||''),'Giorno preferito: '+(get('day')||'da definire'),'Nome: '+(get('name')||''));}
+  if(kind==='quote'){lines.push('Lavoro: '+(get('service')||''),'Dettagli: '+(get('details')||''),'Nome: '+(get('name')||''));}
+  if(kind==='boat'){lines.push('Barca/servizio: '+(get('service')||''),'Data: '+(get('day')||'da definire'),'Durata: '+(get('dur')||''),'Persone: '+(get('guests')||''));}
+  if(kind==='table'){lines.push('Vorrei prenotare un tavolo.','Data: '+(get('day')||'da definire'),'Persone: '+(get('guests')||''),'Nome: '+(get('name')||''));}
+  const txt=encodeURIComponent(lines.join('\n'));
+  if(wa){window.open('https://wa.me/'+wa+'?text='+txt,'_blank');}
+  else if(mail){window.location.href='mailto:'+mail+'?subject='+encodeURIComponent('Richiesta da '+biz)+'&body='+txt;}
+  else{window.location.href='tel:+'+f.dataset.tel;}
+}
 </script>
 </body>
 </html>

@@ -4,8 +4,8 @@ Anteprime di siti web personalizzati per le attività locali da contattare, prep
 
 ## Cosa c'è in questa repo
 
-- `index.html` — pagina indice con tutte le anteprime (apribile anche con GitHub Pages).
-- `siti/<nome-azienda>/index.html` — 21 siti dimostrativi personalizzati per le aziende con **priorità Alta**: chi non ha un sito proprio e chi ce l'ha da rifare. Ogni sito ha contatti reali, pulsante chiama/WhatsApp, mappa, versione inglese dei testi principali e grafica ottimizzata per telefono.
+- `index.html` — pagina indice con tutte le anteprime e filtri per zona e categoria. Link pubblico: https://1mattia.github.io/siti-dintorni/
+- `siti/<nome-azienda>/index.html` — 21 siti dimostrativi personalizzati per le aziende con **priorità Alta** (v2, 18/12/2026): **layout diversi per categoria** (ristoranti con menu e prenotazione tavolo; hotel/B&B/campeggio/lido con barra di prenotazione e schede camere; saloni con servizi e appuntamenti; negozi con vetrina e ordine per il ritiro; servizi con preventivo; barche con flotta e itinerari), palette e testi propri per ogni azienda, moduli che aprono la richiesta già compilata su WhatsApp o email, galleria con ingrandimento, FAQ, mappa integrata e versione inglese. **Responsive verificato** con screenshot su telefono e desktop: nessun overflow a 320/375/768/1280 px.
 - `dati/aziende.csv` e `dati/aziende.json` — elenco completo delle **42 attività** (21 Alta, 19 Media, 2 Bassa) con contatti pubblici, sito attuale, problema trovato, proposta e prossimo passo. Sono gli stessi dati del file Excel consegnato a parte (l'Excel non è in repo perché il caricamento accetta solo file di testo).
 
 ## I 21 siti pronti (priorità Alta)
@@ -50,6 +50,6 @@ Anteprime di siti web personalizzati per le attività locali da contattare, prep
 
 ## Prossimi passi
 
-- [ ] Attivare GitHub Pages per avere un link pubblico da mandare ai titolari.
+- [x] GitHub Pages attivo: https://1mattia.github.io/siti-dintorni/ (link diretto per azienda: `siti/<nome-azienda>/`).
 - [ ] Preparare le anteprime anche per le aziende priorità Media, man mano che servono.
 - [ ] Per ogni cliente acquisito: dominio intestato a lui, foto reali, contenuti definitivi, scheda Google curata.
