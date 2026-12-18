@@ -10,124 +10,279 @@
 <meta property="og:image" content="https://images.unsplash.com/photo-1439066615861-d1af74d74000?q=80&w=1200&auto=format&fit=crop">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus:wght@500;600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Hotel Riviera", "description": "Fronte lago a Cadenabbia, prenota diretto e risparmia", "telephone": "+39 0344 40422", "address": "Via Statale Regina 43, 22011 Griante (CO)", "email": "info@hriviera.com"}</script>
-<style>:root{--p:#0E3A53;--a:#C9A227;--bg:#EDF2F5;--fh:'Playfair Display',Georgia,serif;--fb:'Source Sans 3',system-ui,sans-serif}
+<style>:root{--p:#1E3A4C;--a:#A98A5B;--bg:#F3EFE6;--ink:#26333B;--fh:'Marcellus',Georgia,serif;--fb:'Jost',system-ui,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:var(--fb);color:#232323;background:#fff;line-height:1.65;overflow-x:hidden}
+body{margin:0;font-family:var(--fb);color:var(--ink);background:#fff;line-height:1.65;overflow-x:hidden}
 h1,h2,h3{font-family:var(--fh);line-height:1.12;margin:0 0 .55rem;font-weight:600}
-h2{font-size:clamp(1.55rem,4.5vw,2.3rem)}
+h2{font-size:clamp(1.5rem,4.5vw,2.25rem)}
 p{margin:.4rem 0}
 img{max-width:100%;display:block}
 a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,28px)}
-.ribbon{background:#141414;color:#eee;font-size:.8rem;text-align:center;padding:.5rem 1rem}
-.ribbon b{color:#ffd76a}
-header{position:sticky;top:0;background:color-mix(in srgb,#fff 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid #ececec;z-index:60}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.65rem 0;min-height:56px}
-.logo{font-family:var(--fh);font-weight:700;font-size:clamp(1rem,3.5vw,1.25rem);color:var(--p);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:.6rem 0}
+.ribbon{background:#1c1c1c;color:#eee;font-size:.8rem;text-align:center;padding:.5rem 1rem}
+.ribbon b{color:#E3C878}
+header{position:sticky;top:0;background:color-mix(in srgb,#fff 95%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid #ece7dd;z-index:60}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.6rem 0;min-height:56px}
+.logo{font-family:var(--fh);font-weight:700;font-size:clamp(1rem,3.5vw,1.22rem);color:var(--p);text-decoration:none;padding:.6rem 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .links{display:flex;gap:1rem;align-items:center;font-size:.94rem}
-.links a.nl{text-decoration:none;color:#444;padding:.5rem .1rem}
+.links a.nl{text-decoration:none;color:#4a4640;padding:.5rem .1rem}
 .links a.nl:hover{color:var(--p)}
 .lang{display:flex;gap:.25rem;flex:none}
-.lang button{border:1px solid #ddd;background:#fff;border-radius:999px;padding:.3rem .65rem;cursor:pointer;font-size:.8rem;min-height:36px}
+.lang button{border:1px solid #ddd6c8;background:#fff;border-radius:999px;padding:.3rem .65rem;cursor:pointer;font-size:.8rem;min-height:36px}
 .lang button.on{background:var(--p);color:#fff;border-color:var(--p)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;background:var(--p);color:#fff!important;text-decoration:none;padding:.75rem 1.35rem;border-radius:999px;font-weight:600;border:2px solid var(--p);min-height:48px;font-size:1rem;cursor:pointer}
 .btn.alt{background:transparent;color:var(--p)!important}
 .btn.light{background:#fff;color:var(--p)!important;border-color:#fff}
-.btn.ghostw{background:rgba(255,255,255,.14);color:#fff!important;border-color:rgba(255,255,255,.6)}
-.hero{position:relative;color:#fff;background:#111}
-.hero .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.42),rgba(0,0,0,.18) 45%,rgba(0,0,0,.5))}
-.hero.split::after{display:none}
-.hero .in{z-index:1}
-.hero .in{position:relative;padding:clamp(3rem,10vw,5.5rem) 0 clamp(2.6rem,8vw,4.5rem)}
-.zone{text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;color:var(--a);font-weight:700}
-.hero h1{font-size:clamp(2.1rem,8.5vw,3.9rem);margin:.45rem 0 .6rem;max-width:14ch}
-.hero .tag{font-size:clamp(1.02rem,3.4vw,1.25rem);max-width:34rem}
-.cta{display:flex;gap:.65rem;flex-wrap:wrap;margin-top:1.25rem}
-.badges{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.1rem}
-.badges span{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.4);padding:.3rem .75rem;border-radius:999px;font-size:.82rem}
-.hero.split{background:var(--bg);color:#232323}
-.hero.split .in{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,3rem);align-items:center}
-.hero.split .tag{color:#444}
-.hero.split .ph{border-radius:22px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.18)}
-.hero.split .ph img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}
-.marquee{background:var(--p);color:#fff;overflow:hidden;padding:.65rem 0}
-.marquee .track{display:flex;gap:2.2rem;white-space:nowrap;width:max-content;animation:mq 26s linear infinite;font-family:var(--fh);font-size:1.02rem}
-.marquee span::after{content:"✦";margin-left:2.2rem;color:var(--a)}
-@keyframes mq{to{transform:translateX(-50%)}}
-@media(prefers-reduced-motion:reduce){.marquee .track{animation:none}}
+.btn.ghostw{background:rgba(255,255,255,.14);color:#fff!important;border-color:rgba(255,255,255,.65)}
+.kicker{color:var(--p);font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:.74rem;margin-bottom:.35rem}
+.zone{text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;font-weight:700}
 section{padding:clamp(2.6rem,7vw,4.2rem) 0}
 section.alt{background:var(--bg)}
-.kicker{color:var(--p);font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:.74rem;margin-bottom:.35rem}
-.lead{max-width:44rem;color:#444;font-size:1.05rem}
+.lead{max-width:44rem;color:#4a4640;font-size:1.05rem}
+.cta{display:flex;gap:.65rem;flex-wrap:wrap;margin-top:1.25rem}
+.badges{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.1rem}
+.badges span{padding:.3rem .75rem;border-radius:999px;font-size:.82rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem}
+.chips span{background:var(--bg);border:1px solid #e3dac8;color:var(--p);padding:.35rem .8rem;border-radius:999px;font-size:.86rem;font-weight:600}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
-.grid2 .ph{border-radius:20px;overflow:hidden}
-.grid2 .ph img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}
+.ph{overflow:hidden}
+.ph img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:1rem;margin-top:1.5rem}
-.card{background:#fff;border:1px solid #eee;border-radius:16px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,.05);display:flex;flex-direction:column}
+.card{background:#fff;border:1px solid #eee5d5;overflow:hidden;display:flex;flex-direction:column}
 .card img{width:100%;aspect-ratio:16/10;object-fit:cover}
 .card .b{padding:1.05rem 1.15rem 1.25rem}
 .card h3{color:var(--p);font-size:1.12rem}
-.card p{color:#555;font-size:.95rem;margin:0}
+.card p{color:#57534c;font-size:.95rem;margin:0}
 .card .meta{margin-top:.6rem;font-size:.85rem;color:var(--p);font-weight:600}
 .menu{margin-top:1.4rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:1.6rem 2.4rem}
 .menu h3{color:var(--p);border-bottom:2px solid var(--a);padding-bottom:.4rem}
 .mi{display:flex;align-items:baseline;gap:.5rem;padding:.45rem 0}
 .mi .n{font-weight:600}
-.mi .dots{flex:1;border-bottom:2px dotted #ccc;min-width:1.2rem}
-.mi .d{display:block;color:#666;font-size:.88rem;font-weight:400}
+.mi .dots{flex:1;border-bottom:2px dotted #cfc6b2;min-width:1.2rem}
+.mi .d{display:block;color:#6b665c;font-size:.88rem;font-weight:400}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:.8rem;margin-top:1.4rem}
-.gallery button{border:0;padding:0;background:none;cursor:pointer;border-radius:14px;overflow:hidden}
+.gallery button{border:0;padding:0;background:none;cursor:pointer;overflow:hidden}
 .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .35s}
 .gallery button:hover img{transform:scale(1.05)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:1rem;margin-top:1.5rem}
-.stat{background:var(--p);color:#fff;border-radius:16px;padding:1.25rem;text-align:center}
-.stat b{display:block;font-family:var(--fh);font-size:clamp(1.4rem,4vw,1.9rem);color:var(--a)}
+.stat{background:var(--p);color:#fff;padding:1.25rem;text-align:center}
+.stat b{display:block;font-family:var(--fh);font-size:clamp(1.35rem,4vw,1.85rem);color:var(--a)}
 .stat span{font-size:.9rem;opacity:.93}
-.bookbar{background:#fff;border:1px solid #eee;border-radius:18px;box-shadow:0 14px 36px rgba(0,0,0,.14);padding:1rem;display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:.7rem;margin-top:-2.2rem;position:relative;z-index:5}
-.bookbar label{font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#666;display:block}
-.bookbar input,.bookbar select{width:100%;padding:.65rem .7rem;border:1px solid #ddd;border-radius:10px;font:inherit;min-height:48px;background:#fff}
+.bookbar{background:#fff;border:1px solid #eee5d5;box-shadow:0 14px 36px rgba(60,45,20,.14);padding:1rem;display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:.7rem;margin-top:-2.2rem;position:relative;z-index:5}
+.bookbar label{font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#6b665c;display:block}
+.bookbar input,.bookbar select{width:100%;padding:.65rem .7rem;border:1px solid #ddd6c8;font:inherit;min-height:48px;background:#fff}
 .bookbar .go{align-self:end}
-.formcard{background:#fff;border:1px solid #eee;border-radius:18px;padding:clamp(1.1rem,3vw,1.6rem);box-shadow:0 8px 26px rgba(0,0,0,.06)}
+.formcard{background:#fff;border:1px solid #eee5d5;padding:clamp(1.1rem,3vw,1.6rem);box-shadow:0 8px 26px rgba(60,45,20,.07)}
 .formcard .row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
-.formcard label{font-size:.8rem;font-weight:700;color:#555;display:block;margin-top:.7rem}
-.formcard input,.formcard select,.formcard textarea{width:100%;padding:.65rem .7rem;border:1px solid #ddd;border-radius:10px;font:inherit;min-height:48px}
+.formcard label{font-size:.8rem;font-weight:700;color:#57534c;display:block;margin-top:.7rem}
+.formcard input,.formcard select,.formcard textarea{width:100%;padding:.65rem .7rem;border:1px solid #ddd6c8;font:inherit;min-height:48px;background:#fff}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:1rem;margin-top:1.5rem}
-.step{background:#fff;border:1px solid #eee;border-radius:16px;padding:1.2rem}
+.step{background:#fff;border:1px solid #eee5d5;padding:1.2rem}
 .step .num{width:42px;height:42px;border-radius:50%;background:var(--p);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-size:1.15rem;margin-bottom:.6rem}
-details.faq{background:#fff;border:1px solid #eee;border-radius:14px;padding:.9rem 1.1rem;margin-top:.7rem}
+details.faq{background:#fff;border:1px solid #eee5d5;padding:.9rem 1.1rem;margin-top:.7rem}
 details.faq summary{cursor:pointer;font-weight:600;color:var(--p);min-height:44px;padding:.55rem 0;display:flex;align-items:center}
-details.faq p{color:#555}
-.map{border:0;width:100%;height:320px;border-radius:18px}
-.contact{background:#fff;border:1px solid #eee;border-radius:18px;padding:clamp(1.1rem,3vw,1.6rem);box-shadow:0 8px 26px rgba(0,0,0,.06)}
+details.faq p{color:#57534c}
+.map{border:0;width:100%;height:320px;background:#e9e4d8}
+.contact{background:#fff;border:1px solid #eee5d5;padding:clamp(1.1rem,3vw,1.6rem);box-shadow:0 8px 26px rgba(60,45,20,.07)}
 .contact .big{font-family:var(--fh);font-size:1.3rem;color:var(--p)}
-.note{font-size:.85rem;color:#888}
-.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem}
-.chips span{background:var(--bg);border:1px solid #e5ddd2;color:var(--p);padding:.35rem .8rem;border-radius:999px;font-size:.86rem;font-weight:600}
-footer{background:#141414;color:#ddd;padding:2.4rem 0 calc(6rem + env(safe-area-inset-bottom));font-size:.93rem}
-footer .demo{color:#9a9a9a;font-size:.82rem;margin-top:1.1rem;border-top:1px solid #2c2c2c;padding-top:1rem}
+.note{font-size:.85rem;color:#8a8478}
+footer{background:#1c1c1c;color:#ddd;padding:2.4rem 0 calc(6rem + env(safe-area-inset-bottom));font-size:.93rem}
+footer .demo{color:#9a958a;font-size:.82rem;margin-top:1.1rem;border-top:1px solid #2c2c2c;padding-top:1rem}
 .mobilebar{display:none}
 dialog#lb{border:0;padding:0;background:transparent;max-width:min(94vw,900px)}
-dialog#lb img{width:100%;border-radius:16px}
+dialog#lb img{width:100%}
 dialog#lb::backdrop{background:rgba(0,0,0,.75)}
+.divider{display:block;width:100%;height:auto}
 @media(max-width:900px){.links a.nl{display:none}}
 @media(max-width:760px){
 .grid2{grid-template-columns:1fr}
-.hero.split .in{grid-template-columns:1fr}
 .bookbar{grid-template-columns:1fr 1fr;margin-top:1rem}
 .bookbar .go{grid-column:1/-1}
 .formcard .row{grid-template-columns:1fr}
 .mobilebar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:70;box-shadow:0 -3px 16px rgba(0,0,0,.2);padding-bottom:env(safe-area-inset-bottom);background:var(--p)}
 .mobilebar a{text-align:center;padding:.95rem .4rem;text-decoration:none;font-weight:700;color:#fff;background:var(--p);min-height:52px;display:flex;align-items:center;justify-content:center}
-.mobilebar a:last-child{background:var(--a);color:#191919}
+.mobilebar a:last-child{background:var(--a);color:#241f18}
 }
+@media(max-width:640px){.logo{font-size:.92rem}header .btn{padding:.55rem .85rem;font-size:.92rem}.lang button{padding:.3rem .5rem}}
 @media(max-width:420px){.bookbar{grid-template-columns:1fr}.cta .btn{flex:1 1 auto}}
+
+/* --- hero comuni --- */
+.hero{position:relative}
+.hero.full{color:#fff;background:#141414}
+.hero.full .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero.full::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,13,8,.62),rgba(16,13,8,.38) 45%,rgba(16,13,8,.66))}
+.hero.full .in{position:relative;z-index:1;padding:clamp(3rem,10vw,5.5rem) 0 clamp(2.6rem,8vw,4.5rem)}
+.hero.full .zone{color:#EED9A8;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.hero.full .tag{text-shadow:0 1px 10px rgba(0,0,0,.55)}
+.hero h1{font-size:clamp(2.1rem,8.5vw,3.9rem);margin:.45rem 0 .6rem;max-width:15ch}
+.hero .tag{font-size:clamp(1.02rem,3.4vw,1.25rem);max-width:34rem}
+.hero.full .badges span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45)}
+.hero.split{background:var(--bg)}
+.hero.split .in{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;padding:clamp(2.6rem,8vw,4.5rem) 0}
+.hero.split .tag{color:#4a4640}
+.hero.split .zone{color:var(--p)}
+.hero.split .ph{box-shadow:0 18px 44px rgba(60,45,20,.2)}
+.hero.arch .ph img{border-radius:999px 999px 18px 18px}
+.hero.arch .ph{border-radius:999px 999px 18px 18px}
+.hero.poster{background:var(--bg);text-align:center}
+.hero.poster .in{padding:clamp(2.4rem,7vw,4rem) 0}
+.hero.poster .frame{border:3px double var(--p);padding:clamp(1.4rem,5vw,2.6rem);background:#fff;max-width:760px;margin:0 auto}
+.hero.poster h1{max-width:none;margin-left:auto;margin-right:auto}
+.hero.poster .tag{margin:0 auto}
+.hero.poster .cta{justify-content:center}
+.hero.poster .badges{justify-content:center}
+.hero.poster .badges span{border:1.5px solid var(--p);color:var(--p);background:transparent}
+.hero.poster .zone{color:var(--a)}
+.hero.poster .posterimg{margin-top:1.4rem}
+.hero.poster .posterimg img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.hero.editorial{background:#fff;border-bottom:3px solid var(--ink)}
+.hero.editorial .in{padding:clamp(2.2rem,7vw,4rem) 0 0}
+.hero.editorial .zone{color:var(--a);border-bottom:1px solid #ddd6c8;padding-bottom:.6rem;display:block}
+.hero.editorial h1{font-size:clamp(2.4rem,9vw,4.4rem);max-width:16ch}
+.hero.editorial .tag{font-style:italic;color:#4a4640}
+.hero.editorial .edimg{margin-top:1.6rem}
+.hero.editorial .edimg img{width:100%;aspect-ratio:21/9;object-fit:cover}
+.hero.minimal{background:#fff;text-align:left}
+.hero.minimal .in{padding:clamp(3rem,10vw,5rem) 0 clamp(2rem,6vw,3rem)}
+.hero.minimal h1{font-weight:500;letter-spacing:.01em}
+.hero.minimal .zone{color:var(--a)}
+.hero.minimal .rule{width:64px;height:2px;background:var(--a);margin:1.2rem 0}
+.hero.minimal .strip{margin-top:1.8rem}
+.hero.minimal .strip img{width:100%;aspect-ratio:21/8;object-fit:cover}
+.hero.polaroid{background:var(--bg)}
+.hero.polaroid .in{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;padding:clamp(2.6rem,8vw,4.5rem) 0}
+.hero.polaroid .zone{color:var(--p)}
+.hero.polaroid .pol{background:#fff;padding:.7rem .7rem 2.4rem;box-shadow:0 16px 38px rgba(60,45,20,.22);transform:rotate(2deg);max-width:calc(100% - 14px);margin:0 auto}
+.hero.polaroid .pol img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero.polaroid .pol figcaption{font-family:Caveat,cursive;font-size:1.35rem;text-align:center;color:#57534c;margin-top:.5rem}
+.hand{font-family:Caveat,cursive;font-size:1.4rem;color:var(--p)}
+@media(max-width:760px){.hero.split .in,.hero.polaroid .in{grid-template-columns:1fr}.hero.editorial .edimg img{aspect-ratio:16/10}}
+
+/* --- famiglie --- */
+.fam-osteria .gingham{height:14px;background:repeating-conic-gradient(#b4654a 0 25%,#f3e3d3 0 50%) 0 0/28px 28px}
+.fam-osteria .card{border-radius:14px}
+.fam-osteria .card img{border-radius:0}
+.fam-osteria .btn{border-radius:10px}
+.fam-osteria .stamp{display:inline-block;border:2px solid var(--p);color:var(--p);border-radius:50%;width:92px;height:92px;align-items:center;justify-content:center;text-align:center;font-family:var(--fh);transform:rotate(-8deg);padding:.4rem;font-size:.8rem}
+.fam-bosco .card{border-radius:18px 18px 18px 4px}
+.fam-bosco .btn{border-radius:999px 999px 999px 6px}
+.fam-bosco .gallery button{border-radius:120px 120px 14px 14px}
+.fam-bosco .gallery img{border-radius:120px 120px 14px 14px}
+.fam-giornata .card{border-radius:22px}
+.fam-giornata .btn{border-radius:999px}
+.fam-giornata .daysteps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:1rem;margin-top:1.5rem}
+.fam-giornata .daystep{background:#fff;border:1.5px dashed var(--a);border-radius:20px;padding:1.2rem}
+.fam-giornata .daystep .when{font-family:Caveat,cursive;font-size:1.5rem;color:var(--p)}
+.fam-minimal .card{border:0;border-top:1px solid #e6dfd2;box-shadow:none}
+.fam-minimal .btn{border-radius:0;text-transform:uppercase;letter-spacing:.08em;font-size:.88rem}
+.fam-minimal .stat{background:#fff;color:var(--ink);border-top:1px solid #e6dfd2;text-align:left;padding:1rem 0}
+.fam-minimal .stat b{color:var(--p)}
+.fam-minimal h2{font-weight:500}
+.fam-barber header{background:#23272E;border-bottom:3px solid var(--a)}
+.fam-barber .logo{color:#F4F1EA;text-transform:uppercase;letter-spacing:.06em}
+.fam-barber .links a.nl{color:#cfc9ba}
+.fam-barber .lang button{background:transparent;color:#F4F1EA;border-color:#4a5058}
+.fam-barber .lang button.on{background:var(--a);color:#23272E;border-color:var(--a)}
+.fam-barber .btn{background:var(--a);border-color:var(--a);color:#23272E!important;border-radius:4px;text-transform:uppercase;letter-spacing:.05em}
+.fam-barber .btn.ghostw{background:rgba(35,39,46,.35);color:#F4F1EA!important;border-color:rgba(244,241,234,.7)}
+.fam-barber .btn.light{background:#F4F1EA;border-color:#F4F1EA}
+.fam-barber .btn.alt{background:transparent;color:var(--a)!important}
+.fam-barber h1,.fam-barber h2,.fam-barber h3{text-transform:uppercase;letter-spacing:.03em}
+.fam-barber .pole{height:10px;background:repeating-linear-gradient(45deg,#7A2E22 0 16px,#F4F1EA 16px 32px,#274156 32px 48px)}
+.fam-barber .card{border-radius:4px}
+.fam-poster .btn{border-radius:0;text-transform:uppercase;letter-spacing:.06em}
+.fam-poster .card{border:2px solid var(--p);border-radius:0;box-shadow:6px 6px 0 var(--a)}
+.fam-poster .gallery button{border:6px solid #fff;box-shadow:0 6px 18px rgba(60,45,20,.18)}
+.fam-outdoor .card{border-radius:14px}
+.fam-outdoor .patch{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:118px;height:118px;border-radius:50%;background:var(--p);color:#fff;border:3px dashed #F2F0E4;text-align:center;padding:.6rem;margin:.3rem}
+.fam-outdoor .patch b{font-family:var(--fh);font-size:1.05rem;color:#E8D9AE}
+.fam-outdoor .patch span{font-size:.72rem}
+.fam-outdoor .btn{border-radius:8px}
+.fam-tecnico body{background:#EEF1F4}
+.fam-tecnico .blueprint{background-image:linear-gradient(#d7dee6 1px,transparent 1px),linear-gradient(90deg,#d7dee6 1px,transparent 1px);background-size:26px 26px}
+.fam-tecnico .card{border-radius:2px;border:1px solid #c9d3dd}
+.fam-tecnico .btn{border-radius:2px}
+.fam-tecnico .specrow{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid #c9d3dd;padding:.7rem 0;font-size:.95rem}
+.fam-tecnico .specrow b{color:var(--p);font-family:ui-monospace,monospace;font-size:.85rem}
+.fam-editoriale .cols{columns:2;column-gap:2.4rem}
+.fam-editoriale .cols p:first-child::first-letter{font-family:var(--fh);font-size:3.2em;float:left;line-height:.85;padding-right:.12em;color:var(--p)}
+.fam-editoriale .pullquote{font-family:var(--fh);font-size:clamp(1.3rem,3.5vw,1.7rem);border-left:3px solid var(--a);padding-left:1.2rem;margin:1.6rem 0;color:var(--p)}
+.fam-editoriale .card{border-radius:0;border:0;border-top:2px solid var(--ink)}
+.fam-editoriale .btn{border-radius:0}
+@media(max-width:760px){.fam-editoriale .cols{columns:1}}
+.fam-mediterraneo .card{border-radius:120px 120px 14px 14px}
+.fam-mediterraneo .card img{border-radius:120px 120px 0 0}
+.fam-mediterraneo .btn{border-radius:999px 999px 999px 8px}
+.fam-mediterraneo .tile{height:16px;background:repeating-conic-gradient(#c08552 0 25%,#f6f1e7 0 50%) 0 0/32px 32px;opacity:.85}
+.fam-alpino .card{border-radius:12px}
+.fam-alpino .pathsteps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:1rem;margin-top:1.5rem}
+.fam-alpino .pathstep{background:#fff;border-left:4px solid var(--a);padding:1.1rem}
+.fam-pietra .card{border-radius:6px;border:1px solid #d8d5c9}
+.fam-pietra .btn{border-radius:6px}
+.fam-pietra .itin{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:1rem;margin-top:1.5rem}
+.fam-pietra .itin .stop{background:#fff;border:1px solid #d8d5c9;padding:1.1rem;position:relative}
+.fam-pietra .itin .stop::before{content:attr(data-n);position:absolute;top:-14px;left:14px;background:var(--p);color:#fff;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.85rem;font-weight:700}
+.fam-mercato .awning{height:22px;background:repeating-linear-gradient(90deg,#7A3B2E 0 34px,#FBF4E3 34px 68px)}
+.fam-mercato .tagcard{background:#fffdf4;border:1px solid #e3d3ac;border-radius:6px;padding:1.1rem;position:relative;box-shadow:0 4px 14px rgba(60,45,20,.08)}
+.fam-mercato .tagcard::before{content:"";position:absolute;top:10px;right:12px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid #c2a15c}
+.fam-mercato .tagcard img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:4px;margin-bottom:.8rem}
+.fam-mercato .btn{border-radius:6px}
+.fam-retro .checker{height:16px;background:repeating-conic-gradient(#38241A 0 25%,#FBF2DF 0 50%) 0 0/24px 24px}
+.fam-retro .btn{border-radius:999px;text-transform:uppercase;letter-spacing:.05em}
+.fam-retro .card{border-radius:14px;border:2px solid var(--ink)}
+.fam-retro .board{background:#2e2a24;color:#f5eedd;border:6px solid #6B3E26;padding:clamp(1.2rem,4vw,2rem)}
+.fam-retro .board h3{color:#E8C872;border-bottom-color:#E8C872}
+.fam-retro .board .mi .d{color:#cfc6b2}
+.fam-retro .board .mi .dots{border-bottom-color:#6b665c}
+.fam-lavagna .chalk{background:#33332E;color:#F2EFE3;border:8px solid #5B4A2F;padding:clamp(1.2rem,4vw,2rem)}
+.fam-lavagna .chalk h3{color:#E8D9AE;border-bottom-color:#E8D9AE;font-family:Caveat,cursive;font-size:1.6rem}
+.fam-lavagna .chalk .mi .d{color:#cfc9b8}
+.fam-lavagna .chalk .mi .dots{border-bottom-color:#6b665c}
+.fam-lavagna .chalk .mi .n{font-family:Caveat,cursive;font-size:1.35rem;font-weight:600}
+.fam-lavagna .card{border-radius:8px}
+.fam-storico .card{border-radius:0;border:6px solid #fff;box-shadow:0 8px 24px rgba(60,45,20,.16)}
+.fam-storico .card img{filter:sepia(.25)}
+.fam-storico .timeline{margin-top:1.6rem;border-left:2px solid var(--a);padding-left:1.4rem;display:grid;gap:1.2rem}
+.fam-storico .timeline div{position:relative}
+.fam-storico .timeline div::before{content:"";position:absolute;left:-1.72rem;top:.35rem;width:12px;height:12px;border-radius:50%;background:var(--a)}
+.fam-storico .timeline b{color:var(--p);font-family:var(--fh)}
+.fam-storico .btn{border-radius:0}
+.fam-deco .card{border-radius:0;border:1px solid var(--a);outline:1px solid var(--a);outline-offset:4px}
+.fam-deco .btn{border-radius:0;text-transform:uppercase;letter-spacing:.1em;font-size:.88rem}
+.fam-deco .decoline{height:10px;background:linear-gradient(90deg,transparent,var(--a) 20%,var(--a) 80%,transparent);opacity:.7}
+.fam-deco h2{text-align:center}
+.fam-deco .kicker{text-align:center;display:block}
+.fam-casa .gallery{overflow:hidden;padding:.7rem .4rem}
+.fam-casa .gallery button{background:#fff;padding:.55rem .55rem 1.6rem;box-shadow:0 10px 26px rgba(60,45,20,.18)}
+.fam-casa .gallery button:nth-child(odd){transform:rotate(-2deg)}
+.fam-casa .gallery button:nth-child(even){transform:rotate(2deg)}
+.fam-casa .card{border-radius:16px}
+.fam-casa .btn{border-radius:999px}
+.fam-spiaggia .card{border-radius:24px}
+.fam-spiaggia .btn{border-radius:999px}
+.fam-spiaggia .gallery button{border-radius:120px 120px 16px 16px}
+.fam-spiaggia .gallery img{border-radius:120px 120px 16px 16px}
+.fam-nautico .ticket{background:#fff;border:1.5px solid #d8cfb8;display:flex;flex-direction:column;position:relative}
+.fam-nautico .ticket img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.fam-nautico .ticket .b{padding:1.05rem 1.15rem 1.25rem;border-top:2px dashed #c9bfa5}
+.fam-nautico .ticket h3{color:var(--p);text-transform:uppercase;letter-spacing:.04em;font-size:1.05rem}
+.fam-nautico .ticket p{color:#57534c;font-size:.95rem;margin:0}
+.fam-nautico .ticket .meta{margin-top:.6rem;font-size:.85rem;color:var(--a);font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.fam-nautico .rope{height:8px;background:repeating-linear-gradient(45deg,#B4654A 0 10px,#F4EFE3 10px 20px,#1F3A4D 20px 30px)}
+.fam-nautico .btn{border-radius:4px;text-transform:uppercase;letter-spacing:.05em}
+.fam-boutique .asym{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:1.2rem;margin-top:1.5rem}
+.fam-boutique .asym .card:nth-child(2){transform:translateY(18px)}
+.fam-boutique .card{border:0;border-radius:0}
+.fam-boutique .card img{aspect-ratio:3/4}
+.fam-boutique .btn{border-radius:0;text-transform:uppercase;letter-spacing:.12em;font-size:.85rem}
+.fam-boutique .vert{writing-mode:vertical-rl;font-family:var(--fh);letter-spacing:.3em;text-transform:uppercase;color:var(--a);font-size:.8rem}
+@media(max-width:760px){.fam-boutique .asym .card:nth-child(2){transform:none}}
 </style>
 </head>
-<body>
+<body class="fam-deco">
 <div class="ribbon">✨ <b>Anteprima gratuita</b> preparata da Mattia per Hotel Riviera — contenuti e foto da confermare con il titolare</div>
 <header><div class="wrap nav">
 <a class="logo" href="#top">Hotel Riviera</a>
@@ -135,22 +290,11 @@ dialog#lb::backdrop{background:rgba(0,0,0,.75)}
 <span class="lang"><button data-lang="it" class="on">IT</button><button data-lang="en">EN</button></span>
 <a class="btn" href="tel:+39034440422">📞 <span class="i18n" data-en="Call">Chiama</span></a>
 </nav></div></header>
-<div class="hero" id="top"><img class="bgimg" src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?q=80&w=1600&auto=format&fit=crop" alt="Hotel Riviera — Griante · Cadenabbia">
-<div class="wrap in">
-<div class="zone">Hotel 3 stelle · Ristorante · Griante · Cadenabbia</div>
+<div class="hero full" id="top"><img class="bgimg" src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?q=80&w=1600&auto=format&fit=crop" alt="Hotel Riviera">
+<div class="wrap in"><div class="zone">Hotel 3 stelle · Ristorante · Griante · Cadenabbia</div>
 <h1>Hotel Riviera</h1>
-<p class="tag i18n" data-en="Lakefront in Cadenabbia, book direct and save">Fronte lago a Cadenabbia, prenota diretto e risparmia</p>
-<div class="cta"><a class="btn light" href="#prenota">Prenota il soggiorno</a><a class="btn ghostw" href="https://www.google.com/maps/search/?api=1&query=Hotel%20Riviera%20Via%20Statale%20Regina%2043%2C%2022011%20Griante%20%28CO%29" target="_blank" rel="noopener"><span class="i18n" data-en="Directions">Indicazioni</span></a></div>
-<div class="badges"><span>Fronte lago</span><span>Ristorante in hotel</span><span>Prenota diretto</span></div>
-</div></div>
-<div class="marquee" aria-hidden="true"><div class="track"><span>Fronte lago</span><span>Cadenabbia</span><span>Ristorante</span><span>Villa Carlotta</span><span>Lago di Como</span><span>Fronte lago</span><span>Cadenabbia</span><span>Ristorante</span><span>Villa Carlotta</span><span>Lago di Como</span></div></div>
-<section id="chi-siamo" class=""><div class="wrap grid2">
-<div><div class="kicker i18n" data-en="About us">Chi siamo</div>
-<h2>Il lago, dalla finestra</h2>
-<p class="lead">L&#x27;Hotel Riviera accoglie gli ospiti fronte lago a Cadenabbia, con ristorante e la comodità del traghetto vicino: Bellagio, Varenna e Villa Carlotta a portata di mano.</p>
-<p>Il nuovo sito unico sostituisce i due siti datati: prenotazione diretta senza commissioni, offerte per chi prenota qui e contenuti in più lingue per gli ospiti internazionali.</p></div>
-<div class="ph"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1000&auto=format&fit=crop" alt="Hotel Riviera" loading="lazy"></div>
-</div></section>
+<p class="tag i18n" data-en="Lakefront in Cadenabbia, book direct and save">Fronte lago a Cadenabbia, prenota diretto e risparmia</p><div class="cta"><a class="btn light" href="#prenota">Prenota il soggiorno</a><a class="btn ghostw" href="https://www.google.com/maps/search/?api=1&query=Hotel%20Riviera%20Via%20Statale%20Regina%2043%2C%2022011%20Griante%20%28CO%29" target="_blank" rel="noopener"><span class="i18n" data-en="Directions">Indicazioni</span></a></div><div class="badges"><span>Fronte lago</span><span>Ristorante in hotel</span><span>Prenota diretto</span></div></div></div>
+<div class="decoline" aria-hidden="true"></div>
 <div class="wrap"><form class="bookbar" id="f-stay" data-biz="Hotel Riviera" data-wa="" data-mail="info@hriviera.com" data-tel="39034440422" onsubmit="event.preventDefault();sendForm('f-stay','stay')">
 <div><label class="i18n" data-en="Check-in">Arrivo</label><input type="date" name="in"></div>
 <div><label class="i18n" data-en="Check-out">Partenza</label><input type="date" name="out"></div>
@@ -169,26 +313,28 @@ dialog#lb::backdrop{background:rgba(0,0,0,.75)}
 <h2 class="i18n" data-en="Things to do nearby">Cosa fare nei dintorni</h2>
 <div class="cards"><div class="card"><div class="b"><h3>Villa Carlotta</h3><p>Giardini e museo a pochi minuti.</p></div></div><div class="card"><div class="b"><h3>Bellagio e Varenna</h3><p>In traghetto da Cadenabbia.</p></div></div><div class="card"><div class="b"><h3>Menaggio</h3><p>Lungolago e centro storico vicini.</p></div></div></div>
 </div></section>
-<section id="prenota"><div class="wrap grid2">
-<div><div class="kicker i18n" data-en="Direct booking">Prenotazione diretta</div>
-<h2 class="i18n" data-en="Book direct, save the commissions">Prenota diretto, senza commissioni</h2>
-<p class="lead i18n" data-en="Booking from this site means talking straight to us: best conditions and personal advice on your stay.">Prenotare da questo sito significa parlare direttamente con noi: condizioni migliori e consigli su misura per il tuo soggiorno.</p></div>
+<section class="alt" id="prenota"><div class="wrap grid2">
+<div><div class="kicker i18n" data-en="Book">Prenota</div>
+<h2>Prenota diretto, senza commissioni</h2><p class="lead">Prenotare da questo sito significa parlare direttamente con noi: condizioni migliori e consigli su misura.</p></div>
 <div class="formcard"><form id="f-stay2" data-biz="Hotel Riviera" data-wa="" data-mail="info@hriviera.com" data-tel="39034440422" onsubmit="event.preventDefault();sendForm('f-stay2','stay')">
 <div class="row"><div><label class="i18n" data-en="Check-in">Arrivo</label><input type="date" name="in"></div>
 <div><label class="i18n" data-en="Check-out">Partenza</label><input type="date" name="out"></div></div>
 <label class="i18n" data-en="Guests">Ospiti</label><select name="guests"><option>2</option><option>3</option><option>4</option><option>5+</option></select>
 <div class="cta"><button class="btn" type="submit">Prenota il soggiorno</button></div></form></div>
-</div></section>
-<section><div class="wrap">
+</div></section><section id="chi-siamo" class=""><div class="wrap grid2">
+<div><div class="kicker i18n" data-en="About us">Chi siamo</div>
+<h2>Il lago, dalla finestra</h2>
+<p class="lead">L&#x27;Hotel Riviera accoglie gli ospiti fronte lago a Cadenabbia, con ristorante e la comodità del traghetto vicino: Bellagio, Varenna e Villa Carlotta a portata di mano.</p>
+<p>Il nuovo sito unico sostituisce i due siti datati: prenotazione diretta senza commissioni, offerte per chi prenota qui e contenuti in più lingue per gli ospiti internazionali.</p></div>
+<div class="ph"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1000&auto=format&fit=crop" alt="Hotel Riviera" loading="lazy"></div>
+</div></section><section><div class="wrap">
 <div class="kicker i18n" data-en="Gallery">Galleria</div>
 <h2 class="i18n" data-en="A look inside">Uno sguardo dentro</h2>
 <div class="gallery"><button data-full="https://images.unsplash.com/photo-1439066615861-d1af74d74000?q=80&w=1400&auto=format&fit=crop" aria-label="Foto 1"><img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?q=80&w=700&auto=format&fit=crop" alt="Hotel Riviera — foto 1" loading="lazy"></button><button data-full="https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=1400&auto=format&fit=crop" aria-label="Foto 2"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=700&auto=format&fit=crop" alt="Hotel Riviera — foto 2" loading="lazy"></button><button data-full="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1400&auto=format&fit=crop" aria-label="Foto 3"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=700&auto=format&fit=crop" alt="Hotel Riviera — foto 3" loading="lazy"></button></div>
 <p class="note i18n" data-en="Stock photos for this preview: real photos will be added with the owner.">Foto di repertorio per questa anteprima: le foto reali saranno aggiunte con il titolare.</p>
-</div></section>
-<section class="alt"><div class="wrap">
+</div></section><section class="alt"><div class="wrap">
 <div class="kicker i18n" data-en="Useful info">Info utili</div>
-<h2 class="i18n" data-en="Frequently asked questions">Domande frequenti</h2><details class="faq"><summary>Perché prenotare diretto?</summary><p>Migliori condizioni e contatto diretto con l&#x27;hotel, senza intermediari.</p></details><details class="faq"><summary>Il traghetto è vicino?</summary><p>Sì: l&#x27;imbarcadero di Cadenabbia è a pochi minuti.</p></details><details class="faq"><summary>Avete il ristorante?</summary><p>Sì, in hotel: cucina italiana e menu stagionale.</p></details></div></section>
-<section id="contatti"><div class="wrap">
+<h2 class="i18n" data-en="Frequently asked questions">Domande frequenti</h2><details class="faq"><summary>Perché prenotare diretto?</summary><p>Migliori condizioni e contatto diretto con l&#x27;hotel, senza intermediari.</p></details><details class="faq"><summary>Il traghetto è vicino?</summary><p>Sì: l&#x27;imbarcadero di Cadenabbia è a pochi minuti.</p></details><details class="faq"><summary>Avete il ristorante?</summary><p>Sì, in hotel: cucina italiana e menu stagionale.</p></details></div></section><section id="contatti"><div class="wrap">
 <div class="kicker i18n" data-en="Contact">Contatti</div>
 <h2 class="i18n" data-en="Where we are">Dove siamo</h2>
 <div class="grid2">
@@ -218,7 +364,7 @@ function sendForm(formId, kind){
   let lines=['Buongiorno, sono interessato a '+biz+'.'];
   if(kind==='stay'){lines.push('Arrivo: '+(get('in')||'da definire'),'Partenza: '+(get('out')||'da definire'),'Ospiti: '+(get('guests')||'2'));}
   if(kind==='appt'){lines.push('Servizio: '+(get('service')||''),'Giorno preferito: '+(get('day')||'da definire'),'Nome: '+(get('name')||''));}
-  if(kind==='quote'){lines.push('Lavoro: '+(get('service')||''),'Dettagli: '+(get('details')||''),'Nome: '+(get('name')||''));}
+  if(kind==='quote'){lines.push('Richiesta: '+(get('service')||''),'Dettagli: '+(get('details')||''),'Nome: '+(get('name')||''));}
   if(kind==='boat'){lines.push('Barca/servizio: '+(get('service')||''),'Data: '+(get('day')||'da definire'),'Durata: '+(get('dur')||''),'Persone: '+(get('guests')||''));}
   if(kind==='table'){lines.push('Vorrei prenotare un tavolo.','Data: '+(get('day')||'da definire'),'Persone: '+(get('guests')||''),'Nome: '+(get('name')||''));}
   const txt=encodeURIComponent(lines.join('\n'));
