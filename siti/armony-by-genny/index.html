@@ -280,20 +280,116 @@ dialog#lb::backdrop{background:rgba(0,0,0,.75)}
 .fam-boutique .btn{border-radius:0;text-transform:uppercase;letter-spacing:.12em;font-size:.85rem}
 .fam-boutique .vert{writing-mode:vertical-rl;font-family:var(--fh);letter-spacing:.3em;text-transform:uppercase;color:var(--a);font-size:.8rem}
 @media(max-width:760px){.fam-boutique .asym .card:nth-child(2){transform:none}}
+
+/* larghezze */
+.w-narrow .wrap{max-width:800px}
+.w-wide .wrap{max-width:1320px}
+/* nav */
+header.nav-center .nav{flex-direction:column;gap:.35rem;padding:.8rem 0 .5rem}
+header.nav-center .logo{font-size:1.35rem}
+header.nav-center .links{justify-content:center;flex-wrap:wrap}
+header.nav-min .links a.nl{display:none}
+header.nav-dark{background:#23272E;border-bottom:3px solid var(--a)}
+header.nav-dark .logo{color:#F4F1EA}
+header.nav-dark .links a.nl{color:#cfc9ba}
+header.nav-dark .lang button{background:transparent;color:#F4F1EA;border-color:#4a5058}
+header.nav-dark .lang button.on{background:var(--a);color:#23272E;border-color:var(--a)}
+header.nav-overlay{position:relative;z-index:60;background:transparent;border-bottom:0;backdrop-filter:none;margin-bottom:-86px}
+.hero.formhero .in{padding-top:clamp(8.5rem,16vw,10rem)}
+.hero.formhero .badges span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45)}
+.hero.formhero .bgimg{opacity:.68}
+header.nav-overlay .logo{color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+header.nav-overlay .links a.nl{color:#fff}
+header.nav-overlay .lang button{background:rgba(255,255,255,.15);color:#fff;border-color:rgba(255,255,255,.5)}
+header.nav-overlay .lang button.on{background:#fff;color:var(--p)}
+/* hero collage */
+.hero.collage{background:var(--bg);padding:clamp(2.2rem,7vw,3.6rem) 0}
+.hero.collage .zone{color:var(--p)}
+.hero.collage .grid3{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:.7rem;margin-top:1.4rem}
+.hero.collage .grid3 img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.hero.collage .grid3 img:first-child{aspect-ratio:auto;min-height:100%}
+@media(max-width:760px){.hero.collage .grid3{grid-template-columns:1fr 1fr}.hero.collage .grid3 img:first-child{grid-column:1/-1;aspect-ratio:16/9}}
+/* hero type */
+.hero.type{background:#fff;padding:clamp(3rem,10vw,5.5rem) 0 0}
+.hero.type .zone{color:var(--a)}
+.hero.type h1{font-size:clamp(2.6rem,11vw,5rem);max-width:14ch}
+.hero.type .strip{margin-top:2rem}
+.hero.type .strip img{width:100%;aspect-ratio:21/7;object-fit:cover}
+@media(max-width:760px){.hero.type .strip img{aspect-ratio:16/10}}
+/* hero splitrev */
+.hero.splitrev{background:var(--bg)}
+.hero.splitrev .in{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;padding:clamp(2.6rem,8vw,4.5rem) 0}
+.hero.splitrev .zone{color:var(--p)}
+.hero.splitrev .ph{box-shadow:0 18px 44px rgba(60,45,20,.2)}
+.hero.splitrev .ph img{border-radius:999px 999px 18px 18px}
+@media(max-width:760px){.hero.splitrev .in{grid-template-columns:1fr}}
+/* hero form */
+.hero.formhero{position:relative;color:#fff;background:#141414}
+.hero.formhero .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
+.hero.formhero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(16,13,8,.72),rgba(16,13,8,.3) 60%,rgba(16,13,8,.5))}
+.hero.formhero .in{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;padding:clamp(8.5rem,16vw,10rem) 0 clamp(3.4rem,10vw,5.5rem)}
+.hero.formhero .zone{color:#EED9A8}
+.hero.formhero .formcard{color:var(--ink)}
+@media(max-width:820px){.hero.formhero .in{grid-template-columns:1fr}}
+/* tabs */
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.3rem}
+.tabs button{border:1.5px solid var(--p);background:#fff;color:var(--p);border-radius:999px;padding:.55rem 1.05rem;cursor:pointer;font:inherit;font-weight:600;min-height:44px}
+.tabs button.on{background:var(--p);color:#fff}
+.tabpanel{display:none;margin-top:1.2rem}
+.tabpanel.on{display:block}
+/* accordion */
+.acc details{background:#fff;border:1px solid #eee5d5;margin-top:.7rem}
+.acc summary{cursor:pointer;padding:1rem 1.2rem;display:flex;align-items:center;gap:1rem;min-height:56px;list-style:none}
+.acc summary::-webkit-details-marker{display:none}
+.acc .n{font-family:var(--fh);font-size:1.4rem;color:var(--a);min-width:2ch}
+.acc summary b{font-family:var(--fh);font-size:1.15rem;color:var(--p)}
+.acc .body{padding:0 1.2rem 1.2rem 3.4rem;color:#57534c}
+/* hscroll */
+.hscroll{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.4rem .1rem 1rem;margin-top:1.4rem;-webkit-overflow-scrolling:touch}
+.hscroll>*{flex:0 0 min(300px,82vw);scroll-snap-align:start}
+.hscroll .card,.hscroll .ticket,.hscroll .tagcard{height:100%}
+/* zigzag */
+.zig{display:grid;gap:clamp(1.4rem,4vw,2.6rem);margin-top:1.6rem}
+.zig .row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center}
+.zig .row:nth-child(even) .ph{order:2}
+.zig .ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
+@media(max-width:760px){.zig .row{grid-template-columns:1fr}.zig .row:nth-child(even) .ph{order:0}}
+/* table */
+.pricetable{width:100%;border-collapse:collapse;margin-top:1.4rem;background:#fff;table-layout:fixed}
+.pricetable td{padding:.85rem .6rem;border-bottom:1px solid #eee5d5;vertical-align:top;word-wrap:break-word}
+.pricetable td:first-child{font-weight:600;color:var(--p);width:30%}
+.pricetable td:last-child{text-align:right;color:#6b665c;width:24%}
+@media(max-width:560px){.pricetable td{padding:.7rem .4rem;font-size:.92rem}.pricetable td:first-child{width:26%}}
+/* timeline */
+.vtimeline{margin-top:1.8rem;border-left:2px solid var(--a);padding-left:1.6rem;display:grid;gap:1.6rem}
+.vtimeline .ev{position:relative}
+.vtimeline .ev::before{content:"";position:absolute;left:-2.05rem;top:.3rem;width:14px;height:14px;border-radius:50%;background:var(--p);border:2px solid #fff}
+.vtimeline .ev b{font-family:var(--fh);font-size:1.15rem;color:var(--p)}
+.vtimeline .ev p{color:#57534c;margin:.2rem 0 0}
+/* footer */
+footer.giant .gname{font-family:var(--fh);font-size:clamp(2rem,9vw,4.2rem);line-height:1;color:#fff;margin-bottom:.8rem}
+footer.min{padding:1.6rem 0 calc(5.4rem + env(safe-area-inset-bottom));font-size:.88rem}
+/* mobilebar varianti */
+.mobilebar.pill{left:50%;right:auto;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));border-radius:999px;overflow:hidden;box-shadow:0 10px 28px rgba(0,0,0,.3);width:min(92vw,420px);padding-bottom:0}
+.mobilebar.triple{grid-template-columns:1fr 1fr 1fr}
+.mobilebar.triple a.mid{background:var(--a);color:#241f18}
+.mobilebar.triple a:last-child{background:#fff;color:var(--p)}
+.mobilebar.none{display:none!important}
+@media(max-width:760px){body.mbar-none footer{padding-bottom:2.4rem}}
 </style>
 </head>
-<body class="fam-minimal">
+<body class="fam-minimal w-narrow mbar-none">
 <div class="ribbon">✨ <b>Anteprima gratuita</b> preparata da Mattia per Armony by Genny — contenuti e foto da confermare con il titolare</div>
-<header><div class="wrap nav">
+<header class="nav-min"><div class="wrap nav">
 <a class="logo" href="#top">Armony by Genny</a>
 <nav class="links"><a class="nl i18n" href="#chi-siamo" data-en="About">Chi siamo</a><a class="nl i18n" href="#servizi" data-en="Services">Servizi</a><a class="nl i18n" href="#prenota" data-en="Book">Appuntamenti</a><a class="nl i18n" href="#contatti" data-en="Contact">Contatti</a>
 <span class="lang"><button data-lang="it" class="on">IT</button><button data-lang="en">EN</button></span>
 <a class="btn" href="tel:+39034472337">📞 <span class="i18n" data-en="Call">Chiama</span></a>
 </nav></div></header>
-<div class="hero minimal" id="top"><div class="wrap in"><div class="zone">Estetica · Benessere · Porlezza</div>
+<div class="hero type" id="top"><div class="wrap"><div class="zone">Estetica · Benessere · Porlezza</div>
 <h1>Armony by Genny</h1>
-<p class="tag i18n" data-en="New name, same care: your wellbeing in Porlezza">Nuovo nome, stessa cura: il tuo benessere a Porlezza</p><div class="rule"></div>
-<div class="cta"><a class="btn " href="#prenota">Prenota un appuntamento</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=Armony%20by%20Genny%20Via%20Ceresio%2048%2C%2022018%20Porlezza%20%28CO%29" target="_blank" rel="noopener"><span class="i18n" data-en="Directions">Indicazioni</span></a></div>
+<p class="tag i18n" data-en="New name, same care: your wellbeing in Porlezza">Nuovo nome, stessa cura: il tuo benessere a Porlezza</p>
+<div class="cta"><a class="btn " href="#prenota">Prenota un appuntamento</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=Armony%20by%20Genny%20Via%20Ceresio%2048%2C%2022018%20Porlezza%20%28CO%29" target="_blank" rel="noopener"><span class="i18n" data-en="Directions">Indicazioni</span></a></div><div class="chips"><span>Nuovo rebranding 2026</span><span>Trattamenti specialistici</span><span>Porlezza</span></div>
 <div class="strip"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=1600&auto=format&fit=crop" alt="Armony by Genny"></div></div></div>
 <div class="wrap" aria-hidden="true"><div style="height:1px;background:#ddd6c8"></div></div>
 <section id="chi-siamo" class=""><div class="wrap grid2">
@@ -303,17 +399,10 @@ dialog#lb::backdrop{background:rgba(0,0,0,.75)}
 <p>Con il sito, servizi e prenotazioni sono semplici e trasparenti: scegli il trattamento, proponi un giorno, pensiamo noi a confermarti l&#x27;orario.</p></div>
 <div class="ph"><img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?q=80&w=1000&auto=format&fit=crop" alt="Armony by Genny" loading="lazy"></div>
 </div></section><section class="alt" id="servizi"><div class="wrap">
-<div class="kicker i18n" data-en="Services">Servizi</div>
-<h2>Trattamenti e percorsi</h2>
-<div class="menu"><div><div class="mi"><span class="n">Trattamenti viso<span class="d">Pulizia profonda, idratazione e percorsi anti-età su misura.</span></span><span class="dots"></span><span class="i18n" data-en="by appointment">su appuntamento</span></div><div class="mi"><span class="n">Trattamenti corpo<span class="d">Rimodellamento, drenaggio e benessere totale.</span></span><span class="dots"></span><span class="i18n" data-en="by appointment">su appuntamento</span></div><div class="mi"><span class="n">Epilazione<span class="d">Tecniche delicate per una pelle liscia a lungo.</span></span><span class="dots"></span><span class="i18n" data-en="by appointment">su appuntamento</span></div><div class="mi"><span class="n">Manicure e pedicure<span class="d">Cura completa di mani e piedi.</span></span><span class="dots"></span><span class="i18n" data-en="by appointment">su appuntamento</span></div><div class="mi"><span class="n">Consulenza personalizzata<span class="d">Analisi e percorso costruito insieme a te.</span></span><span class="dots"></span><span class="i18n" data-en="by appointment">su appuntamento</span></div></div></div>
-<p class="note i18n" data-en="Demo list: services and prices will be finalised with the owner.">Elenco dimostrativo: servizi e prezzi saranno concordati con il titolare.</p>
-</div></section>
-<section><div class="wrap">
-<div class="kicker i18n" data-en="Why choose us">Perché sceglierci</div>
-<h2>Il benessere su misura</h2>
-<div class="cards"><div class="card"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?q=80&w=800&auto=format&fit=crop" alt="Specializzazione" loading="lazy"><div class="b"><h3>Specializzazione</h3><p>Trattamenti mirati, non pacchetti generici.</p></div></div><div class="card"><img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?q=80&w=800&auto=format&fit=crop" alt="Consulenza vera" loading="lazy"><div class="b"><h3>Consulenza vera</h3><p>Ogni percorso nasce da una chiacchierata.</p></div></div><div class="card"><img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=800&auto=format&fit=crop" alt="Nel cuore di Porlezza" loading="lazy"><div class="b"><h3>Nel cuore di Porlezza</h3><p>Via Ceresio, facile da raggiungere.</p></div></div></div><div class="stats"><div class="stat"><b>2026</b><span>nuovo rebranding</span></div><div class="stat"><b>Su misura</b><span>percorsi personalizzati</span></div><div class="stat"><b>Porlezza</b><span>Via Ceresio</span></div></div>
-</div></section>
-<section class="alt" id="prenota"><div class="wrap grid2">
+<div class="kicker">Servizi</div><h2>Trattamenti e percorsi</h2><div class="acc"><details><summary><span class="n">01</span><b>Trattamenti viso</b></summary><div class="body">Pulizia profonda, idratazione e percorsi anti-età su misura.<br><span class="note">Su appuntamento — prezzo da confermare con il titolare.</span></div></details><details><summary><span class="n">02</span><b>Trattamenti corpo</b></summary><div class="body">Rimodellamento, drenaggio e benessere totale.<br><span class="note">Su appuntamento — prezzo da confermare con il titolare.</span></div></details><details><summary><span class="n">03</span><b>Epilazione</b></summary><div class="body">Tecniche delicate per una pelle liscia a lungo.<br><span class="note">Su appuntamento — prezzo da confermare con il titolare.</span></div></details><details><summary><span class="n">04</span><b>Manicure e pedicure</b></summary><div class="body">Cura completa di mani e piedi.<br><span class="note">Su appuntamento — prezzo da confermare con il titolare.</span></div></details><details><summary><span class="n">05</span><b>Consulenza personalizzata</b></summary><div class="body">Analisi e percorso costruito insieme a te.<br><span class="note">Su appuntamento — prezzo da confermare con il titolare.</span></div></details></div>
+<p class="note">Elenco dimostrativo: servizi e prezzi saranno concordati con il titolare.</p>
+<div class="stats"><div class="stat"><b>2026</b><span>nuovo rebranding</span></div><div class="stat"><b>Su misura</b><span>percorsi personalizzati</span></div><div class="stat"><b>Porlezza</b><span>Via Ceresio</span></div></div>
+</div></section><section class="alt" id="prenota"><div class="wrap grid2">
 <div><div class="kicker i18n" data-en="Book">Prenota</div>
 <h2>Prenota il tuo appuntamento</h2><p class="lead">Scegli il servizio e un giorno: ti confermiamo noi l&#x27;orario.</p></div>
 <div class="formcard"><form id="f-appt" data-biz="Armony by Genny" data-wa="" data-mail="" data-tel="39034472337" onsubmit="event.preventDefault();sendForm('f-appt','appt')">
@@ -339,11 +428,7 @@ dialog#lb::backdrop{background:rgba(0,0,0,.75)}
 <div class="cta"><a class="btn" href="tel:+39034472337">Prenota un appuntamento</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=Armony%20by%20Genny%20Via%20Ceresio%2048%2C%2022018%20Porlezza%20%28CO%29" target="_blank" rel="noopener"><span class="i18n" data-en="Open in Google Maps">Apri in Google Maps</span></a></div></div>
 <iframe class="map" src="https://www.google.com/maps?q=Armony%20by%20Genny%20Via%20Ceresio%2048%2C%2022018%20Porlezza%20%28CO%29&output=embed" loading="lazy" title="Mappa — Armony by Genny" referrerpolicy="no-referrer-when-downgrade"></iframe>
 </div></div></section>
-<footer><div class="wrap">
-<b>Armony by Genny</b> · Via Ceresio 48, 22018 Porlezza (CO) · +39 0344 72337
-<div class="demo">Anteprima dimostrativa preparata da Mattia (San Nazzaro Val Cavargna) per presentare il progetto del sito. Foto di repertorio (Unsplash) da sostituire con le foto reali dell'attività; testi, orari, menu e servizi da confermare con il titolare prima della pubblicazione.</div>
-</div></footer>
-<div class="mobilebar"><a href="tel:+39034472337">📞 Chiama</a><a href="https://www.google.com/maps/search/?api=1&query=Armony%20by%20Genny%20Via%20Ceresio%2048%2C%2022018%20Porlezza%20%28CO%29" target="_blank" rel="noopener">Indicazioni</a></div>
+<footer class="min"><div class="wrap"><b>Armony by Genny</b> · Via Ceresio 48, 22018 Porlezza (CO) · +39 0344 72337<div class="demo">Anteprima dimostrativa preparata da Mattia (San Nazzaro Val Cavargna) per presentare il progetto del sito. Foto di repertorio (Unsplash) da sostituire con le foto reali dell'attività; testi, orari, menu e servizi da confermare con il titolare prima della pubblicazione.</div></div></footer>
 <dialog id="lb"><img alt="Foto ingrandita"></dialog>
 <script>
 const langBtns=document.querySelectorAll('.lang button');
@@ -366,6 +451,15 @@ function sendForm(formId, kind){
   else if(mail){window.location.href='mailto:'+mail+'?subject='+encodeURIComponent('Richiesta da '+biz)+'&body='+txt;}
   else{window.location.href='tel:+'+f.dataset.tel;}
 }
+
+document.querySelectorAll('.tabs').forEach(function(t){
+  const btns=t.querySelectorAll('button');
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    btns.forEach(x=>x.classList.toggle('on',x===b));
+    const scope=t.parentElement;
+    scope.querySelectorAll('.tabpanel').forEach(p=>p.classList.toggle('on',p.id===b.dataset.panel));
+  });});
+});
 </script>
 </body>
 </html>

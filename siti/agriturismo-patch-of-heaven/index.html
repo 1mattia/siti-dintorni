@@ -280,21 +280,117 @@ dialog#lb::backdrop{background:rgba(0,0,0,.75)}
 .fam-boutique .btn{border-radius:0;text-transform:uppercase;letter-spacing:.12em;font-size:.85rem}
 .fam-boutique .vert{writing-mode:vertical-rl;font-family:var(--fh);letter-spacing:.3em;text-transform:uppercase;color:var(--a);font-size:.8rem}
 @media(max-width:760px){.fam-boutique .asym .card:nth-child(2){transform:none}}
+
+/* larghezze */
+.w-narrow .wrap{max-width:800px}
+.w-wide .wrap{max-width:1320px}
+/* nav */
+header.nav-center .nav{flex-direction:column;gap:.35rem;padding:.8rem 0 .5rem}
+header.nav-center .logo{font-size:1.35rem}
+header.nav-center .links{justify-content:center;flex-wrap:wrap}
+header.nav-min .links a.nl{display:none}
+header.nav-dark{background:#23272E;border-bottom:3px solid var(--a)}
+header.nav-dark .logo{color:#F4F1EA}
+header.nav-dark .links a.nl{color:#cfc9ba}
+header.nav-dark .lang button{background:transparent;color:#F4F1EA;border-color:#4a5058}
+header.nav-dark .lang button.on{background:var(--a);color:#23272E;border-color:var(--a)}
+header.nav-overlay{position:relative;z-index:60;background:transparent;border-bottom:0;backdrop-filter:none;margin-bottom:-86px}
+.hero.formhero .in{padding-top:clamp(8.5rem,16vw,10rem)}
+.hero.formhero .badges span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45)}
+.hero.formhero .bgimg{opacity:.68}
+header.nav-overlay .logo{color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+header.nav-overlay .links a.nl{color:#fff}
+header.nav-overlay .lang button{background:rgba(255,255,255,.15);color:#fff;border-color:rgba(255,255,255,.5)}
+header.nav-overlay .lang button.on{background:#fff;color:var(--p)}
+/* hero collage */
+.hero.collage{background:var(--bg);padding:clamp(2.2rem,7vw,3.6rem) 0}
+.hero.collage .zone{color:var(--p)}
+.hero.collage .grid3{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:.7rem;margin-top:1.4rem}
+.hero.collage .grid3 img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.hero.collage .grid3 img:first-child{aspect-ratio:auto;min-height:100%}
+@media(max-width:760px){.hero.collage .grid3{grid-template-columns:1fr 1fr}.hero.collage .grid3 img:first-child{grid-column:1/-1;aspect-ratio:16/9}}
+/* hero type */
+.hero.type{background:#fff;padding:clamp(3rem,10vw,5.5rem) 0 0}
+.hero.type .zone{color:var(--a)}
+.hero.type h1{font-size:clamp(2.6rem,11vw,5rem);max-width:14ch}
+.hero.type .strip{margin-top:2rem}
+.hero.type .strip img{width:100%;aspect-ratio:21/7;object-fit:cover}
+@media(max-width:760px){.hero.type .strip img{aspect-ratio:16/10}}
+/* hero splitrev */
+.hero.splitrev{background:var(--bg)}
+.hero.splitrev .in{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;padding:clamp(2.6rem,8vw,4.5rem) 0}
+.hero.splitrev .zone{color:var(--p)}
+.hero.splitrev .ph{box-shadow:0 18px 44px rgba(60,45,20,.2)}
+.hero.splitrev .ph img{border-radius:999px 999px 18px 18px}
+@media(max-width:760px){.hero.splitrev .in{grid-template-columns:1fr}}
+/* hero form */
+.hero.formhero{position:relative;color:#fff;background:#141414}
+.hero.formhero .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
+.hero.formhero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(16,13,8,.72),rgba(16,13,8,.3) 60%,rgba(16,13,8,.5))}
+.hero.formhero .in{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;padding:clamp(8.5rem,16vw,10rem) 0 clamp(3.4rem,10vw,5.5rem)}
+.hero.formhero .zone{color:#EED9A8}
+.hero.formhero .formcard{color:var(--ink)}
+@media(max-width:820px){.hero.formhero .in{grid-template-columns:1fr}}
+/* tabs */
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.3rem}
+.tabs button{border:1.5px solid var(--p);background:#fff;color:var(--p);border-radius:999px;padding:.55rem 1.05rem;cursor:pointer;font:inherit;font-weight:600;min-height:44px}
+.tabs button.on{background:var(--p);color:#fff}
+.tabpanel{display:none;margin-top:1.2rem}
+.tabpanel.on{display:block}
+/* accordion */
+.acc details{background:#fff;border:1px solid #eee5d5;margin-top:.7rem}
+.acc summary{cursor:pointer;padding:1rem 1.2rem;display:flex;align-items:center;gap:1rem;min-height:56px;list-style:none}
+.acc summary::-webkit-details-marker{display:none}
+.acc .n{font-family:var(--fh);font-size:1.4rem;color:var(--a);min-width:2ch}
+.acc summary b{font-family:var(--fh);font-size:1.15rem;color:var(--p)}
+.acc .body{padding:0 1.2rem 1.2rem 3.4rem;color:#57534c}
+/* hscroll */
+.hscroll{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.4rem .1rem 1rem;margin-top:1.4rem;-webkit-overflow-scrolling:touch}
+.hscroll>*{flex:0 0 min(300px,82vw);scroll-snap-align:start}
+.hscroll .card,.hscroll .ticket,.hscroll .tagcard{height:100%}
+/* zigzag */
+.zig{display:grid;gap:clamp(1.4rem,4vw,2.6rem);margin-top:1.6rem}
+.zig .row{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center}
+.zig .row:nth-child(even) .ph{order:2}
+.zig .ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
+@media(max-width:760px){.zig .row{grid-template-columns:1fr}.zig .row:nth-child(even) .ph{order:0}}
+/* table */
+.pricetable{width:100%;border-collapse:collapse;margin-top:1.4rem;background:#fff;table-layout:fixed}
+.pricetable td{padding:.85rem .6rem;border-bottom:1px solid #eee5d5;vertical-align:top;word-wrap:break-word}
+.pricetable td:first-child{font-weight:600;color:var(--p);width:30%}
+.pricetable td:last-child{text-align:right;color:#6b665c;width:24%}
+@media(max-width:560px){.pricetable td{padding:.7rem .4rem;font-size:.92rem}.pricetable td:first-child{width:26%}}
+/* timeline */
+.vtimeline{margin-top:1.8rem;border-left:2px solid var(--a);padding-left:1.6rem;display:grid;gap:1.6rem}
+.vtimeline .ev{position:relative}
+.vtimeline .ev::before{content:"";position:absolute;left:-2.05rem;top:.3rem;width:14px;height:14px;border-radius:50%;background:var(--p);border:2px solid #fff}
+.vtimeline .ev b{font-family:var(--fh);font-size:1.15rem;color:var(--p)}
+.vtimeline .ev p{color:#57534c;margin:.2rem 0 0}
+/* footer */
+footer.giant .gname{font-family:var(--fh);font-size:clamp(2rem,9vw,4.2rem);line-height:1;color:#fff;margin-bottom:.8rem}
+footer.min{padding:1.6rem 0 calc(5.4rem + env(safe-area-inset-bottom));font-size:.88rem}
+/* mobilebar varianti */
+.mobilebar.pill{left:50%;right:auto;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));border-radius:999px;overflow:hidden;box-shadow:0 10px 28px rgba(0,0,0,.3);width:min(92vw,420px);padding-bottom:0}
+.mobilebar.triple{grid-template-columns:1fr 1fr 1fr}
+.mobilebar.triple a.mid{background:var(--a);color:#241f18}
+.mobilebar.triple a:last-child{background:#fff;color:var(--p)}
+.mobilebar.none{display:none!important}
+@media(max-width:760px){body.mbar-none footer{padding-bottom:2.4rem}}
 </style>
 </head>
-<body class="fam-alpino">
+<body class="fam-alpino w-normal">
 <div class="ribbon">✨ <b>Anteprima gratuita</b> preparata da Mattia per Agriturismo Patch of Heaven — contenuti e foto da confermare con il titolare</div>
-<header><div class="wrap nav">
+<header class="nav-min"><div class="wrap nav">
 <a class="logo" href="#top">Agriturismo Patch of Heaven</a>
 <nav class="links"><a class="nl i18n" href="#chi-siamo" data-en="About">Chi siamo</a><a class="nl i18n" href="#menu" data-en="Menu">Menu</a><a class="nl i18n" href="#prenota" data-en="Book">Prenota</a><a class="nl i18n" href="#contatti" data-en="Contact">Contatti</a>
 <span class="lang"><button data-lang="it" class="on">IT</button><button data-lang="en">EN</button></span>
 <a class="btn" href="tel:+393395446183">📞 <span class="i18n" data-en="Call">Chiama</span></a>
 </nav></div></header>
-<div class="hero split split" id="top"><div class="wrap in">
-<div><div class="zone">Agriturismo · Claino con Osteno</div>
+<div class="hero collage" id="top"><div class="wrap"><div class="zone">Agriturismo · Claino con Osteno</div>
 <h1>Agriturismo Patch of Heaven</h1>
-<p class="tag i18n" data-en="A patch of heaven between lake and mountains">Un angolo di paradiso tra lago e montagna</p><div class="cta"><a class="btn " href="#prenota">Prenota il tuo tavolo</a><a class="btn alt" href="https://wa.me/393395446183" target="_blank" rel="noopener">WhatsApp</a></div><div class="chips"><span>Km 0</span><span>Vista lago</span><span>Anche a piedi</span></div></div>
-<div class="ph"><img src="https://images.unsplash.com/photo-1500076656116-558758c991c1?q=80&w=1200&auto=format&fit=crop" alt="Agriturismo Patch of Heaven"></div>
+<p class="tag i18n" data-en="A patch of heaven between lake and mountains">Un angolo di paradiso tra lago e montagna</p>
+<div class="cta"><a class="btn " href="#prenota">Prenota il tuo tavolo</a><a class="btn alt" href="https://wa.me/393395446183" target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="grid3"><img src="https://images.unsplash.com/photo-1500076656116-558758c991c1?q=80&w=1200&auto=format&fit=crop" alt="Agriturismo Patch of Heaven"><img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?q=80&w=800&auto=format&fit=crop" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=800&auto=format&fit=crop" alt="" loading="lazy"></div>
 </div></div>
 <svg class="divider" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0,70 L180,25 L320,55 L520,10 L700,50 L900,18 L1080,52 L1260,28 L1440,60 L1440,70 Z" fill="#4A6741" opacity="0.18"/></svg>
 <section id="chi-siamo"><div class="wrap">
@@ -303,18 +399,10 @@ dialog#lb::backdrop{background:rgba(0,0,0,.75)}
 <p class="lead">Sopra Claino con Osteno, Patch of Heaven è un agriturismo speciale: cucina lombarda ed emiliana, prodotti a km 0 e una vista sul lago di Lugano che ripaga il viaggio. Si arriva in auto o a piedi, tra i sentieri.</p><p>Il sito racconta l&#x27;esperienza e rende la prenotazione semplice, con indicazioni chiare per raggiungerci.</p>
 <div class="pathsteps"><div class="pathstep"><h3>Si sale</h3><p>In auto o a piedi, tra i sentieri sopra Claino con Osteno.</p></div><div class="pathstep"><h3>Si arriva</h3><p>La vista sul lago di Lugano ripaga il viaggio.</p></div><div class="pathstep"><h3>Si mangia</h3><p>Cucina lombarda ed emiliana con i prodotti dell&#x27;azienda.</p></div></div>
 </div></section><section class="alt" id="menu"><div class="wrap">
-<div class="kicker i18n" data-en="Menu">Il menu</div>
-<h2 class="i18n" data-en="From our kitchen">Dalla nostra cucina</h2>
-<p class="lead">Cucina lombarda ed emiliana, con i prodotti dell&#x27;azienda.</p>
-<div class="cards"><div class="card"><div class="b"><h3>Dall&#x27;azienda</h3><div class="mi"><span class="n">Antipasti km 0<span class="d">Salumi, formaggi e verdure dell&#x27;orto.</span></span><span class="dots"></span></div><div class="mi"><span class="n">Primi fatti in casa<span class="d">Pasta e ricette di famiglia.</span></span><span class="dots"></span></div><div class="mi"><span class="n">Secondi e contorni<span class="d">Carni e verdure di stagione.</span></span><span class="dots"></span></div></div></div><div class="card"><div class="b"><h3>Dolci</h3><div class="mi"><span class="n">Dolci casalinghi<span class="d">Come una volta.</span></span><span class="dots"></span></div><div class="mi"><span class="n">Frutta e conserve<span class="d">I sapori dell&#x27;azienda.</span></span><span class="dots"></span></div></div></div><div class="card"><div class="b"><h3>Da bere</h3><div class="mi"><span class="n">Vini locali<span class="d">Selezione del territorio.</span></span><span class="dots"></span></div><div class="mi"><span class="n">Bevande naturali<span class="d">Succhi e proposte fresche.</span></span><span class="dots"></span></div></div></div></div>
-<p class="note i18n" data-en="Demo menu: dishes and prices will be finalised with the owner.">Menu dimostrativo: piatti e prezzi definitivi saranno concordati con il titolare.</p>
-</div></section>
-<section><div class="wrap">
-<div class="kicker i18n" data-en="Why choose us">Perché sceglierci</div>
-<h2>Perché salire fin qui</h2>
-<div class="cards"><div class="card"><img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?q=80&w=800&auto=format&fit=crop" alt="Km 0 vero" loading="lazy"><div class="b"><h3>Km 0 vero</h3><p>Dall&#x27;orto e dall&#x27;azienda alla tavola.</p></div></div><div class="card"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=800&auto=format&fit=crop" alt="Vista lago" loading="lazy"><div class="b"><h3>Vista lago</h3><p>Un panorama che vale il viaggio.</p></div></div><div class="card"><img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?q=80&w=800&auto=format&fit=crop" alt="Anche a piedi" loading="lazy"><div class="b"><h3>Anche a piedi</h3><p>Sentieri e natura fino alla porta.</p></div></div></div><div class="stats"><div class="stat"><b>Km 0</b><span>prodotti propri</span></div><div class="stat"><b>Vista lago</b><span>panorama unico</span></div><div class="stat"><b>Prenota</b><span>posti limitati</span></div></div>
-</div></section>
-<section class="alt" id="prenota"><div class="wrap grid2">
+<div class="kicker">Il menu</div><h2>Dalla nostra cucina</h2><p class="lead">Cucina lombarda ed emiliana, con i prodotti dell&#x27;azienda.</p><div class="vtimeline"><div class="ev"><b>Si sale</b><p>In auto o a piedi, tra i sentieri sopra Claino con Osteno.</p></div><div class="ev"><b>Si arriva</b><p>La vista sul lago di Lugano ripaga il viaggio.</p></div><div class="ev"><b>Si mangia</b><p>Cucina lombarda ed emiliana con i prodotti dell&#x27;azienda.</p></div><div class="ev"><b>Si resta</b><p>Notti tranquille tra lago e montagna.</p></div></div><div class="cards"><div class="card"><img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?q=80&w=800&auto=format&fit=crop" alt="Km 0 vero" loading="lazy"><div class="b"><h3>Km 0 vero</h3><p>Dall&#x27;orto e dall&#x27;azienda alla tavola.</p></div></div><div class="card"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=800&auto=format&fit=crop" alt="Vista lago" loading="lazy"><div class="b"><h3>Vista lago</h3><p>Un panorama che vale il viaggio.</p></div></div><div class="card"><img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?q=80&w=800&auto=format&fit=crop" alt="Anche a piedi" loading="lazy"><div class="b"><h3>Anche a piedi</h3><p>Sentieri e natura fino alla porta.</p></div></div></div>
+<p class="note">Menu dimostrativo: piatti e prezzi definitivi saranno concordati con il titolare.</p>
+<div class="stats"><div class="stat"><b>Km 0</b><span>prodotti propri</span></div><div class="stat"><b>Vista lago</b><span>panorama unico</span></div><div class="stat"><b>Prenota</b><span>posti limitati</span></div></div>
+</div></section><section class="alt" id="prenota"><div class="wrap grid2">
 <div><div class="kicker i18n" data-en="Book">Prenota</div>
 <h2>Prenota il tuo tavolo</h2><p class="lead">Invia la richiesta in un tocco: arriva direttamente a noi, senza intermediari.</p></div>
 <div class="formcard"><form id="f-table" data-biz="Agriturismo Patch of Heaven" data-wa="393395446183" data-mail="" data-tel="393395446183" onsubmit="event.preventDefault();sendForm('f-table','table')">
@@ -340,11 +428,7 @@ dialog#lb::backdrop{background:rgba(0,0,0,.75)}
 <div class="cta"><a class="btn" href="tel:+393395446183">Prenota il tuo tavolo</a><a class="btn alt" href="https://wa.me/393395446183" target="_blank" rel="noopener">WhatsApp</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=Agriturismo%20Patch%20of%20Heaven%20Via%20Tremesco%2C%2022010%20Claino%20con%20Osteno%20%28CO%29" target="_blank" rel="noopener"><span class="i18n" data-en="Open in Google Maps">Apri in Google Maps</span></a></div></div>
 <iframe class="map" src="https://www.google.com/maps?q=Agriturismo%20Patch%20of%20Heaven%20Via%20Tremesco%2C%2022010%20Claino%20con%20Osteno%20%28CO%29&output=embed" loading="lazy" title="Mappa — Agriturismo Patch of Heaven" referrerpolicy="no-referrer-when-downgrade"></iframe>
 </div></div></section>
-<footer><div class="wrap">
-<b>Agriturismo Patch of Heaven</b> · Via Tremesco, 22010 Claino con Osteno (CO) · 339 544 6183
-<div class="demo">Anteprima dimostrativa preparata da Mattia (San Nazzaro Val Cavargna) per presentare il progetto del sito. Foto di repertorio (Unsplash) da sostituire con le foto reali dell'attività; testi, orari, menu e servizi da confermare con il titolare prima della pubblicazione.</div>
-</div></footer>
-<div class="mobilebar"><a href="tel:+393395446183">📞 Chiama</a><a href="https://wa.me/393395446183" target="_blank" rel="noopener">WhatsApp</a></div>
+<footer><div class="wrap"><b>Agriturismo Patch of Heaven</b> · Via Tremesco, 22010 Claino con Osteno (CO) · 339 544 6183<div class="demo">Anteprima dimostrativa preparata da Mattia (San Nazzaro Val Cavargna) per presentare il progetto del sito. Foto di repertorio (Unsplash) da sostituire con le foto reali dell'attività; testi, orari, menu e servizi da confermare con il titolare prima della pubblicazione.</div></div></footer><div class="mobilebar"><a href="tel:+393395446183">📞 Chiama</a><a href="https://wa.me/393395446183" target="_blank" rel="noopener">WhatsApp</a></div>
 <dialog id="lb"><img alt="Foto ingrandita"></dialog>
 <script>
 const langBtns=document.querySelectorAll('.lang button');
@@ -367,6 +451,15 @@ function sendForm(formId, kind){
   else if(mail){window.location.href='mailto:'+mail+'?subject='+encodeURIComponent('Richiesta da '+biz)+'&body='+txt;}
   else{window.location.href='tel:+'+f.dataset.tel;}
 }
+
+document.querySelectorAll('.tabs').forEach(function(t){
+  const btns=t.querySelectorAll('button');
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    btns.forEach(x=>x.classList.toggle('on',x===b));
+    const scope=t.parentElement;
+    scope.querySelectorAll('.tabpanel').forEach(p=>p.classList.toggle('on',p.id===b.dataset.panel));
+  });});
+});
 </script>
 </body>
 </html>
